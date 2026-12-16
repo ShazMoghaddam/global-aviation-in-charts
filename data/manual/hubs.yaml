@@ -1,0 +1,373 @@
+# The major hubs in the report: 34 airports or city systems across every region.
+#
+# kind:
+#   airport      one airport, the same one throughout.
+#   replacement  a new airport replaced an old one, which closed to passenger airline traffic.
+#                The line joins them, and the chart marks the year of the move.
+#   city_system  a new airport opened but the old one kept operating (for example for domestic or
+#                low-cost flights). The line adds both together in every year, so it stays like for
+#                like, and the chart says so.
+#
+# airports: IATA code, name, and the years each one counts towards the hub (no to_year means it
+# still does). In a move year both airports can have traffic, and both are added.
+# Move dates are checked against the airports' own sources while collecting the traffic.
+# Traffic for each hub is hand-collected into hub_traffic.csv, one row per airport and year,
+# with a source on every row. Most European hubs also appear in Eurostat's airport data, which is
+# used to cross-check them.
+
+regions:
+- North America
+- Latin America
+- Europe
+- Middle East
+- Africa
+- Asia-Pacific
+hubs:
+  ATL:
+    name: Atlanta Hartsfield-Jackson
+    city: Atlanta
+    iso3: USA
+    region: North America
+    kind: airport
+    airports:
+    - iata: ATL
+      name: Hartsfield-Jackson Atlanta International
+  DFW:
+    name: Dallas/Fort Worth
+    city: Dallas
+    iso3: USA
+    region: North America
+    kind: airport
+    airports:
+    - iata: DFW
+      name: Dallas/Fort Worth International
+  DEN:
+    name: Denver
+    city: Denver
+    iso3: USA
+    region: North America
+    kind: replacement
+    airports:
+    - iata: DEN
+      name: Stapleton International
+      to_year: 1994
+    - iata: DEN
+      name: Denver International
+      from_year: 1995
+    note: Denver International replaced Stapleton in February 1995.
+  ORD:
+    name: Chicago O'Hare
+    city: Chicago
+    iso3: USA
+    region: North America
+    kind: airport
+    airports:
+    - iata: ORD
+      name: O'Hare International
+  LAX:
+    name: Los Angeles
+    city: Los Angeles
+    iso3: USA
+    region: North America
+    kind: airport
+    airports:
+    - iata: LAX
+      name: Los Angeles International
+  JFK:
+    name: New York JFK
+    city: New York
+    iso3: USA
+    region: North America
+    kind: airport
+    airports:
+    - iata: JFK
+      name: John F. Kennedy International
+  YYZ:
+    name: Toronto Pearson
+    city: Toronto
+    iso3: CAN
+    region: North America
+    kind: airport
+    airports:
+    - iata: YYZ
+      name: Toronto Pearson International
+  MEX:
+    name: Mexico City
+    city: Mexico City
+    iso3: MEX
+    region: Latin America
+    kind: airport
+    airports:
+    - iata: MEX
+      name: Benito Juárez International
+    note: Felipe Ángeles International (NLU) opened in 2022 as a second airport for the city and is
+      not included, so part of Mexico City's traffic after 2022 is outside this line.
+  GRU:
+    name: São Paulo Guarulhos
+    city: São Paulo
+    iso3: BRA
+    region: Latin America
+    kind: airport
+    airports:
+    - iata: GRU
+      name: São Paulo/Guarulhos International
+  BOG:
+    name: Bogotá El Dorado
+    city: Bogotá
+    iso3: COL
+    region: Latin America
+    kind: airport
+    airports:
+    - iata: BOG
+      name: El Dorado International
+  LHR:
+    name: London Heathrow
+    city: London
+    iso3: GBR
+    region: Europe
+    kind: airport
+    airports:
+    - iata: LHR
+      name: Heathrow
+  CDG:
+    name: Paris Charles de Gaulle
+    city: Paris
+    iso3: FRA
+    region: Europe
+    kind: airport
+    airports:
+    - iata: CDG
+      name: Paris-Charles de Gaulle
+  AMS:
+    name: Amsterdam Schiphol
+    city: Amsterdam
+    iso3: NLD
+    region: Europe
+    kind: airport
+    airports:
+    - iata: AMS
+      name: Amsterdam Airport Schiphol
+  FRA:
+    name: Frankfurt
+    city: Frankfurt
+    iso3: DEU
+    region: Europe
+    kind: airport
+    airports:
+    - iata: FRA
+      name: Frankfurt Airport
+  MAD:
+    name: Madrid-Barajas
+    city: Madrid
+    iso3: ESP
+    region: Europe
+    kind: airport
+    airports:
+    - iata: MAD
+      name: Adolfo Suárez Madrid-Barajas
+  IST:
+    name: Istanbul
+    city: Istanbul
+    iso3: TUR
+    region: Europe
+    kind: replacement
+    airports:
+    - iata: ISL
+      name: Istanbul Atatürk
+      to_year: 2019
+    - iata: IST
+      name: Istanbul Airport
+      from_year: 2018
+    note: Istanbul Airport opened in late 2018 and took over Atatürk's airline traffic in April 2019,
+      so 2018 and 2019 can have traffic at both and both are added. Istanbul's second airport, Sabiha
+      Gökçen (SAW), is not included.
+  DXB:
+    name: Dubai International
+    city: Dubai
+    iso3: ARE
+    region: Middle East
+    kind: airport
+    airports:
+    - iata: DXB
+      name: Dubai International
+    note: Dubai World Central (DWC) is a separate, much smaller airport and is not included.
+  DOH:
+    name: Doha
+    city: Doha
+    iso3: QAT
+    region: Middle East
+    kind: replacement
+    airports:
+    - iata: DOH
+      name: Doha International
+      to_year: 2014
+    - iata: DOH
+      name: Hamad International
+      from_year: 2014
+    note: Hamad International replaced Doha International in 2014.
+  JNB:
+    name: Johannesburg O.R. Tambo
+    city: Johannesburg
+    iso3: ZAF
+    region: Africa
+    kind: airport
+    airports:
+    - iata: JNB
+      name: O.R. Tambo International
+  CAI:
+    name: Cairo
+    city: Cairo
+    iso3: EGY
+    region: Africa
+    kind: airport
+    airports:
+    - iata: CAI
+      name: Cairo International
+  PEK:
+    name: Beijing Capital
+    city: Beijing
+    iso3: CHN
+    region: Asia-Pacific
+    kind: airport
+    airports:
+    - iata: PEK
+      name: Beijing Capital International
+    note: Beijing Daxing (PKX) opened in 2019 as a second airport, not a replacement, so it is not added.
+      Some of Capital's fall after 2019 is traffic moving to Daxing.
+  PVG:
+    name: Shanghai Pudong
+    city: Shanghai
+    iso3: CHN
+    region: Asia-Pacific
+    kind: airport
+    airports:
+    - iata: PVG
+      name: Shanghai Pudong International
+      from_year: 1999
+    note: Pudong opened in 1999. Shanghai Hongqiao (SHA) is a separate airport and is not included.
+  CAN:
+    name: Guangzhou Baiyun
+    city: Guangzhou
+    iso3: CHN
+    region: Asia-Pacific
+    kind: replacement
+    airports:
+    - iata: CAN
+      name: Old Baiyun
+      to_year: 2004
+    - iata: CAN
+      name: Guangzhou Baiyun International
+      from_year: 2004
+    note: The new Baiyun airport replaced the old one in August 2004.
+  HND:
+    name: Tokyo Haneda
+    city: Tokyo
+    iso3: JPN
+    region: Asia-Pacific
+    kind: airport
+    airports:
+    - iata: HND
+      name: Tokyo International (Haneda)
+    note: Tokyo Narita (NRT) is a separate airport and is not included.
+  ICN:
+    name: Seoul
+    city: Seoul
+    iso3: KOR
+    region: Asia-Pacific
+    kind: city_system
+    airports:
+    - iata: GMP
+      name: Gimpo International
+    - iata: ICN
+      name: Incheon International
+      from_year: 2001
+    note: Incheon took over most international flights from Gimpo in 2001, but Gimpo stayed open for domestic
+      and some regional flights. Both are added together in every year.
+  HKG:
+    name: Hong Kong
+    city: Hong Kong
+    iso3: HKG
+    region: Asia-Pacific
+    kind: replacement
+    airports:
+    - iata: HKG
+      name: Kai Tak
+      to_year: 1998
+    - iata: HKG
+      name: Hong Kong International (Chek Lap Kok)
+      from_year: 1998
+    note: Chek Lap Kok replaced Kai Tak in July 1998, so 1998 is split between them.
+  SIN:
+    name: Singapore Changi
+    city: Singapore
+    iso3: SGP
+    region: Asia-Pacific
+    kind: airport
+    airports:
+    - iata: SIN
+      name: Singapore Changi
+  BKK:
+    name: Bangkok
+    city: Bangkok
+    iso3: THA
+    region: Asia-Pacific
+    kind: city_system
+    airports:
+    - iata: DMK
+      name: Don Mueang International
+    - iata: BKK
+      name: Suvarnabhumi
+      from_year: 2006
+    note: Suvarnabhumi replaced Don Mueang in 2006, but Don Mueang reopened in 2007 and is now the low-cost
+      airlines' base. Both are added together in every year.
+  KUL:
+    name: Kuala Lumpur
+    city: Kuala Lumpur
+    iso3: MYS
+    region: Asia-Pacific
+    kind: replacement
+    airports:
+    - iata: SZB
+      name: Subang
+      to_year: 1998
+    - iata: KUL
+      name: Kuala Lumpur International
+      from_year: 1998
+    note: KLIA replaced Subang for most airline traffic in June 1998, so 1998 is split between them.
+  CGK:
+    name: Jakarta Soekarno-Hatta
+    city: Jakarta
+    iso3: IDN
+    region: Asia-Pacific
+    kind: airport
+    airports:
+    - iata: CGK
+      name: Soekarno-Hatta International
+  DEL:
+    name: Delhi
+    city: Delhi
+    iso3: IND
+    region: Asia-Pacific
+    kind: airport
+    airports:
+    - iata: DEL
+      name: Indira Gandhi International
+  BOM:
+    name: Mumbai
+    city: Mumbai
+    iso3: IND
+    region: Asia-Pacific
+    kind: airport
+    airports:
+    - iata: BOM
+      name: Chhatrapati Shivaji Maharaj International
+    note: Navi Mumbai, a second airport for the city, is not included.
+  SYD:
+    name: Sydney Kingsford Smith
+    city: Sydney
+    iso3: AUS
+    region: Asia-Pacific
+    kind: airport
+    airports:
+    - iata: SYD
+      name: Sydney Kingsford Smith

@@ -10,7 +10,7 @@ Raw downloads are cached in `data/raw/` (git-ignored), so re-runs are quick. Pas
 
 - **[`sources.yaml`](sources.yaml)** lists the provider, licence and caveats for each file.
 - **[`COVERAGE.md`](COVERAGE.md)** is the data audit: what each series covers, how complete it is, and any big year-on-year jumps that need a human to check them. It is rebuilt by the fetch, and a test fails if it goes out of date.
-- **`manual/`** will hold hand-collected tables (airports outside Europe, airlines, travel companies), each row with its source.
+- **[`manual/`](manual)** holds the hand-collected tables and definitions (hubs, airlines, hub traffic, airline and company results). Every row has a source, and `python data/fetch.py --only manual` checks the rules.
 
 ## Files
 
@@ -83,3 +83,24 @@ World totals, one row per year:
 
 ### `coverage.csv`
 The audit table behind `COVERAGE.md`.
+
+### `hub_traffic_official.csv`, `hub_traffic.csv`, `hubs.csv`
+Passengers at the 33 hubs. `hub_traffic_official.csv` holds the official datasets; `hub_traffic.csv` adds hand-collected years where no official figure exists; `hubs.csv` has one row per hub and year (`hub`, `year`, `passengers`, `airports`, `complete`), adding up every airport that counts towards a hub. `complete` is `False` when an airport that should count is missing.
+
+### `hub_traffic_monthly.csv`
+Monthly passengers where official monthly data exists (Singapore, Hong Kong).
+
+### `hub_crosscheck.csv`
+Hand-collected figures next to the official figure for the same airport and year, with the difference in %.
+
+### `us_hub_departures.csv`
+`hub`, `year`, `departing_passengers`, `domestic_departing`, `international_departing`: departing passengers only, from BTS T-100. Never added to the hub totals.
+
+### `sec_company_results.csv`
+`company`, `sector`, `year`, `metric` (`revenue_usd`, `operating_profit_usd`, `net_profit_usd`), `value`, with the XBRL tag and filing used.
+
+### `airlines.csv`
+One row per airline and year: `passengers`, `revenue_local_mn`, `operating_profit_local_mn`, `net_profit_local_mn` (each airline's own currency, in millions), `load_factor_pct`, with `source`, `source_url` and a `note` naming the profit measure and anything unusual. Blank means not published, never estimated.
+
+### `company_results.csv`
+Hand-collected results and commercial aircraft `deliveries` for companies that do not file with the SEC (Airbus).

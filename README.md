@@ -6,7 +6,7 @@
 
 Thirty years of global aviation, told through open data: how many people fly and where, the world's major airports and airlines, the travel economy around them, the technology that changed flying, and its impact on the climate. Then scenarios to 2035 and 2045, with honest ranges.
 
-> 🚧 **Work in progress.** Stage 1 of 6 is the data pipeline and data audit. Findings, models, charts and the report site follow in later stages.
+> 🚧 **Work in progress.** Stages 1 and 2 of 6 are done: the data pipeline, the data audit, and the hub, airline and travel-company data. Findings, models, charts and the report site follow in later stages.
 
 **Contents:** [What it will cover](#what-it-will-cover) · [Principles](#principles) · [Data](#data) · [Run it](#run-it) · [Layout](#layout)
 
@@ -14,13 +14,14 @@ Thirty years of global aviation, told through open data: how many people fly and
 
 1. **Flying for everyone?** Passengers against population and income.
 2. **Where the world flies:** the shift towards Asia, the Gulf and Türkiye.
-3. **The hubs:** major airports in every region.
-4. **The airlines:** business models and the rise of low-cost carriers.
-5. **Beyond the runway:** tourism, hotels, booking sites and plane makers.
-6. **Technology and efficiency:** fuller, bigger and more efficient planes.
-7. **Climate:** emissions growth against efficiency gains.
-8. **Shocks:** 9/11, 2008, the 2010 ash cloud and COVID, and how fast each region recovered.
-9. **Scenarios to 2035 and 2045.**
+3. **The hubs:** 33 major airports and city airport systems in every region.
+4. **Head to head:** continents, countries and airports in the same country compared.
+5. **The airlines:** business models and the rise of low-cost carriers.
+6. **Beyond the runway:** tourism, hotels, booking sites and plane makers.
+7. **Technology and efficiency:** fuller, bigger and more efficient planes.
+8. **Climate:** emissions growth against efficiency gains.
+9. **Shocks:** 9/11, 2008, the 2010 ash cloud and COVID, and how fast each region recovered.
+10. **Scenarios to 2035 and 2045.**
 
 Every chart will be drawn with [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts), an open-source charting library by the author of this project.
 
@@ -44,7 +45,10 @@ All open, with no API keys:
 | [Our World in Data](https://ourworldindata.org/co2-emissions-from-aviation) (Lee et al., Bergero et al., Global Carbon Project) | World passenger-km, efficiency and aviation CO2 | 1990 (share of CO2 from 1940) |
 | [OECD](https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD.SEEA/DSD_AIR_TRANSPORT@DF_AIR_TRANSPORT/1.1) | Aviation CO2 by country, from flight tracking | 2013 |
 
-Coming next: hand-collected traffic for major airports outside Europe, airlines' traffic and finances, travel companies, and UK and US history.
+| National airport statistics: [Singapore](https://data.gov.sg), [Hong Kong CAD](https://www.cad.gov.hk/english/statistics.html), [Japan MLIT](https://www.mlit.go.jp), [China CAAC](https://www.caac.gov.cn), [UK CAA](https://www.caa.co.uk), [Statistics Canada](https://www150.statcan.gc.ca), [Australia BITRE](https://data.gov.au/data/dataset/airport-traffic-data), [ACSA](https://www.airports.co.za), [PANYNJ](https://www.panynj.gov), [LAWA](https://www.lawa.org) | Passengers at the major hubs | 1984 (Singapore), 2005 (China) |
+| [US BTS T-100](https://data.bts.gov/d/r495-tyji) | Departing passengers at the six US hubs | 2014 |
+| [SEC company facts](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) | Results of US airlines, LATAM, Boeing and travel companies | 2007 |
+| Annual reports and results releases (hand-collected, every row sourced) | Hub checkpoint years, results of 15 airlines and Airbus | varies |
 
 See [`data/README.md`](data/README.md) for every file and column, [`data/sources.yaml`](data/sources.yaml) for licences and caveats, and [`data/COVERAGE.md`](data/COVERAGE.md) for the audit.
 
@@ -62,8 +66,8 @@ pytest
 ## Layout
 
 ```
-aviation/    pipeline code: downloader, sources, data audit
-data/        fetch script, source register, audit, processed CSVs (and later hand-collected tables)
+aviation/    pipeline code: downloader, sources, official hub readers, SEC reader, data audit
+data/        fetch script, source register, audit, processed CSVs, hand-collected tables (data/manual)
 tests/       offline checks on the code, the processed data and the audit
 ```
 

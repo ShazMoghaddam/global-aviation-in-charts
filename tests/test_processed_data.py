@@ -15,6 +15,15 @@ KEYS = {
     "climate_world_efficiency.csv": ["year"],
     "climate_world_co2_share.csv": ["year"],
     "climate_country_co2.csv": ["iso3", "flights", "scope", "year"],
+    "hub_traffic_official.csv": ["hub", "iata", "year"],
+    "hub_traffic_monthly.csv": ["hub", "month"],
+    "hub_traffic.csv": ["hub", "iata", "year"],
+    "hub_crosscheck.csv": ["hub", "iata", "year"],
+    "hubs.csv": ["hub", "year"],
+    "us_hub_departures.csv": ["hub", "year"],
+    "sec_company_results.csv": ["company", "metric", "year"],
+    "airlines.csv": ["airline", "year"],
+    "company_results.csv": ["company", "year"],
 }
 VALUES = {
     "worldbank_indicators.csv": ["value"],
@@ -24,6 +33,15 @@ VALUES = {
     "climate_world_efficiency.csv": ["passenger_km_bn", "co2_gt"],
     "climate_world_co2_share.csv": ["share_pct"],
     "climate_country_co2.csv": ["co2_tonnes"],
+    "hub_traffic.csv": ["passengers"],
+    "hubs.csv": ["passengers"],
+    "airlines.csv": ["passengers", "revenue_local_mn"],
+    "company_results.csv": ["revenue_local_mn", "deliveries"],
+    "us_hub_departures.csv": [
+        "departing_passengers",
+        "domestic_departing",
+        "international_departing",
+    ],
 }
 
 

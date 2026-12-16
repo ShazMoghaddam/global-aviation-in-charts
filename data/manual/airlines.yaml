@@ -1,0 +1,208 @@
+# The 20 airlines and airline groups in the report, chosen to cover every region and business model.
+#
+# model:
+#   network        full-service airlines built around their home hubs
+#   connector      long-haul airlines whose hub links the world (passengers changing planes there)
+#   low_cost       low-cost airlines, mostly short-haul point-to-point flying
+#   emerging       full-service airlines in fast-growing markets
+#
+# group: true when the results cover several airlines (for example Lufthansa Group includes SWISS
+#   and Austrian). Groups are labelled as groups on every chart, as they are not like for like with
+#   single airlines.
+# currency and year_end: the currency of the annual report and the month its financial year ends.
+#   Results are labelled by the calendar year in which the financial year ends. Both are checked
+#   against each annual report while collecting.
+# source: sec    results come automatically from SEC filings (data/companies.yaml)
+#         manual results are hand-collected from annual reports into airline_results.csv,
+#                with a source on every row
+# last_year (optional): the last year results can exist, when an airline stopped reporting or was
+#   sold. Rows after it are rejected.
+# note (optional): anything a reader needs to know about the series.
+
+airlines:
+  delta:
+    name: Delta Air Lines
+    iso3: USA
+    region: North America
+    model: network
+    group: false
+    currency: USD
+    year_end: 12
+    source: sec
+  united:
+    name: United Airlines
+    iso3: USA
+    region: North America
+    model: network
+    group: false
+    currency: USD
+    year_end: 12
+    source: sec
+  american:
+    name: American Airlines
+    iso3: USA
+    region: North America
+    model: network
+    group: false
+    currency: USD
+    year_end: 12
+    source: sec
+  southwest:
+    name: Southwest Airlines
+    iso3: USA
+    region: North America
+    model: low_cost
+    group: false
+    currency: USD
+    year_end: 12
+    source: sec
+  lufthansa:
+    name: Lufthansa Group
+    iso3: DEU
+    region: Europe
+    model: network
+    group: true
+    currency: EUR
+    year_end: 12
+    source: manual
+  iag:
+    name: International Airlines Group (British Airways, Iberia and others)
+    iso3: GBR
+    region: Europe
+    model: network
+    group: true
+    currency: EUR
+    year_end: 12
+    source: manual
+  air_france_klm:
+    name: Air France-KLM
+    iso3: FRA
+    region: Europe
+    model: network
+    group: true
+    currency: EUR
+    year_end: 12
+    source: manual
+  ryanair:
+    name: Ryanair Group
+    iso3: IRL
+    region: Europe
+    model: low_cost
+    group: true
+    currency: EUR
+    year_end: 3
+    source: manual
+  emirates:
+    name: Emirates
+    iso3: ARE
+    region: Middle East
+    model: connector
+    group: false
+    currency: AED
+    year_end: 3
+    source: manual
+  qatar:
+    name: Qatar Airways
+    iso3: QAT
+    region: Middle East
+    model: connector
+    group: false
+    currency: QAR
+    year_end: 3
+    source: manual
+  turkish:
+    name: Turkish Airlines
+    iso3: TUR
+    region: Europe
+    model: connector
+    group: false
+    currency: USD
+    year_end: 12
+    source: manual
+  singapore:
+    name: Singapore Airlines Group
+    iso3: SGP
+    region: Asia-Pacific
+    model: connector
+    group: true
+    currency: SGD
+    year_end: 3
+    source: manual
+  cathay:
+    name: Cathay Pacific
+    iso3: HKG
+    region: Asia-Pacific
+    model: connector
+    group: false
+    currency: HKD
+    year_end: 12
+    source: manual
+  ana:
+    name: ANA Holdings
+    iso3: JPN
+    region: Asia-Pacific
+    model: network
+    group: true
+    currency: JPY
+    year_end: 3
+    source: manual
+  china_southern:
+    name: China Southern Airlines
+    iso3: CHN
+    region: Asia-Pacific
+    model: emerging
+    group: false
+    currency: CNY
+    year_end: 12
+    source: manual
+  qantas:
+    name: Qantas Group
+    iso3: AUS
+    region: Asia-Pacific
+    model: network
+    group: true
+    currency: AUD
+    year_end: 6
+    source: manual
+  indigo:
+    name: IndiGo (InterGlobe Aviation)
+    iso3: IND
+    region: Asia-Pacific
+    model: low_cost
+    group: false
+    currency: INR
+    year_end: 3
+    source: manual
+  airasia:
+    name: AirAsia (Capital A)
+    iso3: MYS
+    region: Asia-Pacific
+    model: low_cost
+    group: true
+    currency: MYR
+    year_end: 12
+    source: manual
+    last_year: 2024
+    note: Capital A sold its airline business to AirAsia X in December 2025, so results stop at
+      2024. The sale is marked on charts; AirAsia X's results are not joined on.
+  latam:
+    name: LATAM Airlines Group
+    iso3: CHL
+    region: Latin America
+    model: emerging
+    group: true
+    currency: USD
+    year_end: 12
+    source: sec
+  ethiopian:
+    name: Ethiopian Airlines Group
+    iso3: ETH
+    region: Africa
+    model: emerging
+    group: true
+    currency: ETB
+    year_end: 6
+    source: manual
+    note: Audited accounts are in birr, which roughly halved in value after it was floated in July
+      2024. Figures are stored in birr and converted to US dollars later with official exchange
+      rates, labelled as converted.

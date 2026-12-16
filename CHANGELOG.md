@@ -15,3 +15,14 @@ All notable changes to this project are listed here. The format follows [Keep a 
 - Data audit (`data/COVERAGE.md`): first and last year, completeness and flagged jumps for every series, plus known gaps and sources not yet included.
 - Offline tests on the processed data and the audit, and a Check workflow (lint and tests).
 - Repo standards: MIT licence, security policy, contribution guide, Dependabot.
+- Hubs: 33 major airports and city airport systems (`data/manual/hubs.yaml`), with moved airports joined into one city hub line and a `complete` flag when an airport is missing.
+  - Official readers for Singapore, Hong Kong, Japan, New York JFK, Los Angeles, China (CAAC bulletins, 2005 onwards), the UK CAA (Heathrow), Statistics Canada (Toronto), Australia BITRE (Sydney, 1985 onwards), ACSA (Johannesburg, monthly figures added up into calendar years) and Eurostat.
+  - Hand-collected checkpoint years for the other hubs, every row with a source; official data wins and differences are listed in `hub_crosscheck.csv`.
+  - US hub departing passengers from BTS T-100, kept separate from the totals.
+- Airlines: 20 airlines and groups (`data/manual/airlines.yaml`) in one table (`airlines.csv`), from annual reports, multi-year summaries and results releases, plus SEC filings for the US airlines and LATAM.
+- Travel economy: SEC results for Boeing, Booking, Expedia, Marriott and Hilton, and hand-collected Airbus results and deliveries.
+- The SEC reader handles IFRS filers (20-F), with company events noted so big revenue moves are explained.
+- Rules for hand-collected tables (sources, jumps, duplicates, an airline's last year) checked by `python data/fetch.py --only manual` and the tests.
+
+### Fixed
+- The download cache gives pages whose address ends in "/" their own file, so a page and the pages beneath it no longer clash.

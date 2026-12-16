@@ -21,6 +21,7 @@ Built by `python data/fetch.py` from the processed files. Do not edit by hand.
 | `worldbank_indicators.csv` | tourist_departures | 1995 | 2020 | 133 | 41.6 | 2019 | – |
 | `worldbank_indicators.csv` | trade_share_of_gdp_pct | 1970 | 2025 | 193 | 78.5 | 2025 | – |
 | `worldbank_indicators.csv` | urban_share_pct | 1970 | 2025 | 217 | 100 | 2025 | – |
+| `worldbank_indicators.csv` | usd_exchange_rate_lcu | 1970 | 2025 | 214 | 93.7 | – | – |
 | `eurostat_country_passengers.csv` | passengers_domestic | 1993 | 2025 | 37 | 68.2 | – | – |
 | `eurostat_country_passengers.csv` | passengers_international | 1993 | 2025 | 37 | 71.1 | – | – |
 | `eurostat_country_passengers.csv` | passengers_total | 1993 | 2025 | 37 | 71.2 | – | – |
@@ -70,7 +71,7 @@ Population estimates and projections to 2050. Source: [World Bank, Population es
 Air passengers carried by reporting country in Europe (total, domestic, international). Source: [Eurostat (avia_paoc)](https://ec.europa.eu/eurostat/databrowser/view/avia_paoc/default/table), Eurostat reuse policy (free reuse with acknowledgement).
 
 - Countries started reporting in different years, from 1993 onwards, so early totals for Europe as a whole are incomplete. Comparisons over time use countries with a full record.
-- The United Kingdom stops reporting after it left the EU. UK history continues from the CAA (see the hand-collected data in a later stage).
+- The United Kingdom stops reporting after it left the EU. Heathrow continues from the UK Civil Aviation Authority (see hub_traffic_official.csv); a UK country total is still to come.
 - Counted at airports in the reporting country, whatever the airline's nationality, a different view from the World Bank air series, which counts by airline.
 
 ### `eurostat_airport_traffic.csv`
@@ -103,9 +104,83 @@ Aviation CO2 by country, domestic flights and international departures, from 201
 - Uses the territorial view of UN climate inventories, international flights counted where they depart. A country's airlines flying abroad are not added to it.
 - Starts in 2013, so it covers the recent decade only. The long view uses the world series.
 
+### `hub_traffic_official.csv`
+
+Passengers at major hubs from official datasets (Singapore, Hong Kong, Japan, New York, Los Angeles, China, United Kingdom, South Africa, Australia, Canada, Eurostat). Source: [Singapore Department of Statistics, Hong Kong Civil Aviation Department, Japan MLIT, Port Authority of New York and New Jersey, Los Angeles World Airports, Civil Aviation Administration of China, UK Civil Aviation Authority, Airports Company South Africa, BITRE (Australia), Statistics Canada, Eurostat](https://www.cad.gov.hk/english/statistics.html), Each provider's open data terms (free reuse with acknowledgement).
+
+- Singapore's government series counts arrivals plus departures but leaves out passengers who stay on the same plane through a stop, so it is a little lower than Changi's own totals.
+- Japan's figures count every passenger boarding or leaving, transit included, by calendar year. They are within about 0.2% of ACI's 2025 figure for Haneda.
+- JFK figures come from three editions of the Port Authority's annual report. Later editions sometimes revise a year slightly (2019 by about 0.03%); the newest edition is used.
+- Hong Kong's 1998 figure includes Kai Tak for the months before the move in July.
+- Eurostat is used for the European hubs from 2001 only. Before 2001 its airport figures are incomplete (Madrid rises from 12.3m to 33.9m between 1998 and 2001, and Paris CDG has no figures for 1996 to 2000), so earlier years come from the airports' own figures.
+- Heathrow from 2014 comes from the UK Civil Aviation Authority's annual Table 09 (terminal passengers), which replaces Eurostat from that year. In the years both cover (2014 to 2019) they agree to within 0.001%. CAA tables before 2015 are not online in this form.
+- Johannesburg comes from Airports Company South Africa's O.R. Tambo sheet, published by April-to-March financial year with monthly rows. The months are re-added into calendar years (2013 onwards); the reader checks that arrivals plus departures equal the total and that the flight types add up, month by month. The sheet is updated in place, so recent months may be revised.
+- Sydney comes from BITRE's monthly airport traffic data on data.gov.au (1985 onwards), summed into calendar years. BITRE counts revenue passengers on board, so domestic passengers on domestic legs of international flights are left out; the airport's own published totals for 2019, 2024 and 2025 are within 0.15% (see hub_crosscheck.csv).
+- Toronto comes from Statistics Canada table 23-10-0253 (2008 onwards), which counts passengers on commercial air carriers. It runs 2 to 3% below Toronto Pearson's own published totals, which count everyone through the terminals (see hub_crosscheck.csv). The official series is used so that every year is counted the same way.
+- China's figures come from the CAAC yearly airport bulletins (2006 onwards, plus 2005 from the first bulletin's previous-year column). Each bulletin's previous-year column matches the earlier bulletin exactly in every edition. Beijing is Capital airport only; Daxing, which opened in 2019, is not added.
+
+### `hub_traffic_monthly.csv`
+
+Passengers by month at Singapore Changi (1980 to July 2020) and Hong Kong (from 1998). Source: [Singapore Department of Statistics, Hong Kong Civil Aviation Department](https://data.gov.sg/datasets/d_e91c955ca5910869dc57afdb5b7d524d/view), Each provider's open data terms (free reuse with acknowledgement).
+
+- Singapore's monthly series stops in July 2020. Hong Kong's continues to the latest month, and the current year is incomplete.
+
+### `hub_traffic.csv`
+
+Passengers by hub, airport and year, official datasets plus hand-collected figures. Source: [As listed on each row (official statistics, airport operators, aviation authorities)](https://github.com/ShazMoghaddam/global-aviation-in-charts/blob/main/data/manual/hub_traffic.csv), Each source's own terms; figures are facts quoted with their source.
+
+- Where an official dataset and a hand-collected figure cover the same airport and year, the official figure is used and the other is kept in hub_crosscheck.csv with the difference.
+- Many hand-collected figures are published rounded (to the nearest 100 thousand or million); the note on each row says so.
+- Hubs without an official dataset have checkpoint years rather than every year.
+
+### `hub_crosscheck.csv`
+
+Hand-collected hub figures compared with official datasets for the same airport and year. Source: [Built from the two tables above](https://github.com/ShazMoghaddam/global-aviation-in-charts/blob/main/aviation/hubs.py), CC BY 4.0 (this project).
+
+- Small differences are expected from definitions and rounding. Big ones are investigated.
+
+### `us_hub_departures.csv`
+
+Departing passengers at the six US hubs (Atlanta, Dallas/Fort Worth, Denver, Chicago O'Hare, Los Angeles, New York JFK), domestic and international. Source: [US Bureau of Transportation Statistics, T-100 segment summary by origin airport](https://data.bts.gov/d/r495-tyji), US government work (public domain).
+
+- Departing passengers only. BTS publishes airport-level T-100 data by origin airport, so arrivals are not in this table. At these airports total passengers run 2.0 to 2.07 times departures, but that ratio is never used to fill the hub totals, which stay measured.
+- Covers 2014 onwards on this portal; only complete years are kept. Built from airline filings, so it can differ slightly from each airport's own count.
+
+### `hubs.csv`
+
+Passengers per hub and year, adding every airport that counts towards each hub. Source: [Built from hub_traffic.csv and data/manual/hubs.yaml](https://github.com/ShazMoghaddam/global-aviation-in-charts/blob/main/data/manual/hubs.yaml), CC BY 4.0 (this project).
+
+- complete is False when a year is missing an airport that counts towards the hub (for example Seoul's Gimpo, or Atatürk in 2019). Those years are never charted as totals.
+
+### `sec_company_results.csv`
+
+Revenue, operating profit and net profit of SEC-registered airlines and travel companies. Source: [US Securities and Exchange Commission (XBRL company facts from annual reports)](https://www.sec.gov/search-filings/edgar-application-programming-interfaces), US government work (public domain).
+
+- Machine-readable filings start around 2009, so these series cover about 2007 onwards.
+- Profit includes one-off items (tax benefits, write-downs), so a single year can swing hard.
+- Mergers, spin-offs and restatements are noted in data/companies.yaml, and a test fails if a big revenue move has no note. Hilton's revenue is comparable only from 2015.
+- Nominal US dollars, not adjusted for inflation.
+- LATAM files a 20-F under IFRS, so its figures use the IFRS tags (revenue, profit from operating activities, profit attributable to owners of the parent). Foreign filers were required to tag IFRS data from 2017 onwards, so LATAM starts later than the US companies.
+
+### `airlines.csv`
+
+Results and traffic of the 20 airlines and airline groups, in each airline's own currency. Source: [Airline annual reports, results releases and fact sheets (hand-collected, see data/manual/airline_results.csv), plus SEC filings for Delta, United, American, Southwest and LATAM](https://github.com/ShazMoghaddam/global-aviation-in-charts/blob/main/data/manual/airline_results.csv), Figures as published by each airline; this table CC BY 4.0 (this project).
+
+- Each airline's own currency and financial year. Years are labelled by the calendar year in which the financial year ends (for example April 2025 to March 2026 is 2026).
+- Operating profit is each airline's statutory operating line (named in the note), not the "adjusted" or "underlying" figures airlines often lead with. Groups (marked group) cover several airlines and are not like for like with single airlines.
+- Blank means not published as a figure in the source used, never estimated. Rounded figures (Qatar, Turkish 2025, Ethiopian) are flagged in the note.
+- Restated years use the newest edition. Every row has its own source.
+- SEC airlines have no traffic data in their filings, so passengers and load factor are blank.
+
+### `company_results.csv`
+
+Results and aircraft deliveries of travel-economy companies not filing with the SEC (Airbus). Source: [Company results releases (hand-collected, see data/manual/company_results.csv)](https://github.com/ShazMoghaddam/global-aviation-in-charts/blob/main/data/manual/company_results.csv), Figures as published by each company; this table CC BY 4.0 (this project).
+
+- Checkpoint years only so far (2019, 2020, 2024, 2025). Operating profit is EBIT (reported), not EBIT Adjusted.
+
 ## Not yet included
 
 - **US airline traffic (BTS T-100, from 1990):** The BTS TranStats site did not answer automated downloads from the build environment. Next step is to check its official bulk download files, run from a normal machine.
 - **UK airports (CAA, from 1990):** 1990 to 2014 are scanned publications. Annual totals for the main airports will be hand-collected with a source on every row.
-- **Major airports outside Europe:** Hand-collected from each airport's own annual traffic figures (stage 2), with a source URL on every row, because the full ACI dataset is not open.
+- **Major airports outside Europe (in progress):** Official datasets where a government publishes one (Singapore, Hong Kong and Türkiye so far), otherwise hand-collected checkpoint years from each airport's own figures, with a source on every row, because the full ACI dataset is not open.
 - **Airlines and travel companies (traffic and finances):** Hand-collected from annual reports, plus SEC filings for US-listed companies (stage 2).
