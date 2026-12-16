@@ -1,0 +1,117 @@
+income_group,year,passengers_per_person
+High income,1995,0.8819
+High income,1996,0.9391
+High income,1997,0.9779
+High income,1998,0.9808
+High income,1999,1.0519
+High income,2000,1.1211
+High income,2001,1.0787
+High income,2002,1.0499
+High income,2003,1.068
+High income,2004,1.1805
+High income,2005,1.2096
+High income,2006,1.2457
+High income,2007,1.2982
+High income,2008,1.2693
+High income,2009,1.2525
+High income,2010,1.403
+High income,2011,1.448
+High income,2012,1.4844
+High income,2013,1.5301
+High income,2014,1.5908
+High income,2015,1.6744
+High income,2016,1.7523
+High income,2017,1.8304
+High income,2018,1.9155
+High income,2019,1.9891
+High income,2020,0.6791
+High income,2021,0.984
+High income,2022,1.5574
+High income,2023,1.8687
+Upper middle income,1995,0.081
+Upper middle income,1996,0.0855
+Upper middle income,1997,0.0869
+Upper middle income,1998,0.0868
+Upper middle income,1999,0.086
+Upper middle income,2000,0.0926
+Upper middle income,2001,0.1003
+Upper middle income,2002,0.1017
+Upper middle income,2003,0.1044
+Upper middle income,2004,0.1279
+Upper middle income,2005,0.1377
+Upper middle income,2006,0.1487
+Upper middle income,2007,0.1637
+Upper middle income,2008,0.1712
+Upper middle income,2009,0.1877
+Upper middle income,2010,0.2456
+Upper middle income,2011,0.271
+Upper middle income,2012,0.2933
+Upper middle income,2013,0.3179
+Upper middle income,2014,0.3432
+Upper middle income,2015,0.3737
+Upper middle income,2016,0.4024
+Upper middle income,2017,0.4408
+Upper middle income,2018,0.4746
+Upper middle income,2019,0.4874
+Upper middle income,2020,0.241
+Upper middle income,2021,0.2605
+Upper middle income,2022,0.2802
+Upper middle income,2023,0.4535
+Lower middle income,1995,0.0255
+Lower middle income,1996,0.0245
+Lower middle income,1997,0.0264
+Lower middle income,1998,0.0257
+Lower middle income,1999,0.0258
+Lower middle income,2000,0.0256
+Lower middle income,2001,0.0275
+Lower middle income,2002,0.0247
+Lower middle income,2003,0.0236
+Lower middle income,2004,0.0274
+Lower middle income,2005,0.0297
+Lower middle income,2006,0.0357
+Lower middle income,2007,0.0412
+Lower middle income,2008,0.0405
+Lower middle income,2009,0.0413
+Lower middle income,2010,0.0521
+Lower middle income,2011,0.0576
+Lower middle income,2012,0.057
+Lower middle income,2013,0.0584
+Lower middle income,2014,0.0616
+Lower middle income,2015,0.0679
+Lower middle income,2016,0.0754
+Lower middle income,2017,0.0827
+Lower middle income,2018,0.0931
+Lower middle income,2019,0.0928
+Lower middle income,2020,0.0378
+Lower middle income,2021,0.0465
+Lower middle income,2022,0.0764
+Lower middle income,2023,0.0949
+Low income,1995,0.0122
+Low income,1996,0.0128
+Low income,1997,0.0124
+Low income,1998,0.0121
+Low income,1999,0.0121
+Low income,2000,0.0122
+Low income,2001,0.0116
+Low income,2002,0.0102
+Low income,2003,0.0103
+Low income,2004,0.0121
+Low income,2005,0.013
+Low income,2006,0.0132
+Low income,2007,0.0145
+Low income,2008,0.0149
+Low income,2009,0.0147
+Low income,2010,0.0216
+Low income,2011,0.0253
+Low income,2012,0.024
+Low income,2013,0.0251
+Low income,2014,0.0251
+Low income,2015,0.0213
+Low income,2016,0.0221
+Low income,2017,0.025
+Low income,2018,0.0272
+Low income,2019,0.0277
+Low income,2020,0.0115
+Low income,2021,0.0163
+Low income,2022,0.0252
+Low income,2023,0.0306

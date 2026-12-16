@@ -1,0 +1,27 @@
+hub,name,region,year,passengers,vs_2019
+DOH,Doha,Middle East,2025,54300000,1.4
+DEN,Denver,North America,2025,82427962,1.1943
+DFW,Dallas/Fort Worth,North America,2025,85660127,1.1411
+DEL,Delhi,Asia-Pacific,2025,78148081,1.1408
+CAN,Guangzhou Baiyun,Asia-Pacific,2025,83582952,1.1391
+MAD,Madrid-Barajas,Europe,2025,68043437,1.1389
+PVG,Shanghai Pudong,Asia-Pacific,2025,84994548,1.1161
+DXB,Dubai International,Middle East,2025,95200000,1.1019
+GRU,São Paulo Guarulhos,Latin America,2025,47188223,1.0973
+HND,Tokyo Haneda,Asia-Pacific,2025,91542534,1.0473
+LHR,London Heathrow,Europe,2025,84462273,1.0442
+KUL,Kuala Lumpur,Asia-Pacific,2025,63400000,1.0177
+ORD,Chicago O'Hare,North America,2025,84800000,1.0018
+JFK,New York JFK,North America,2025,62629455,1.0009
+SIN,Singapore Changi,Asia-Pacific,2024,67062706,0.992
+ATL,Atlanta Hartsfield-Jackson,North America,2025,106302208,0.9617
+AMS,Amsterdam Schiphol,Europe,2025,68770805,0.9593
+SYD,Sydney Kingsford Smith,Asia-Pacific,2025,42570668,0.9582
+CDG,Paris Charles de Gaulle,Europe,2025,72002540,0.9457
+YYZ,Toronto Pearson,North America,2025,45998881,0.9352
+JNB,Johannesburg O.R. Tambo,Africa,2025,19735437,0.9109
+FRA,Frankfurt,Europe,2025,63100559,0.8959
+MEX,Mexico City,Latin America,2025,44600000,0.8867
+HKG,Hong Kong,Asia-Pacific,2025,60810724,0.853
+LAX,Los Angeles,North America,2025,73709594,0.837
+PEK,Beijing Capital,Asia-Pacific,2025,70742712,0.7073

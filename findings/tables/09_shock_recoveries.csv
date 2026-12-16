@@ -1,0 +1,33 @@
+shock,base_year,region,first_year_change,worst_change,worst_year,back_to_base_year,years_to_recover
+9/11,2000,Latin America & Caribbean,0.0373,-0.0066,2003,2001,1.0
+9/11,2000,Middle East & North Africa,0.023,0.023,2001,2001,1.0
+9/11,2000,Sub-Saharan Africa,-0.0143,-0.0143,2001,2002,2.0
+9/11,2000,Europe & Central Asia,-0.0026,-0.0026,2001,2002,2.0
+9/11,2000,East Asia & Pacific,0.0407,0.0407,2001,2001,1.0
+9/11,2000,South Asia,-0.0169,-0.0169,2001,2002,2.0
+9/11,2000,North America,-0.0629,-0.1129,2003,2004,4.0
+9/11,2000,World,-0.017,-0.017,2001,2004,4.0
+SARS,2002,Latin America & Caribbean,-0.0073,-0.0073,2003,2004,2.0
+SARS,2002,Middle East & North Africa,0.0483,0.0483,2003,2003,1.0
+SARS,2002,Sub-Saharan Africa,0.0788,0.0788,2003,2003,1.0
+SARS,2002,Europe & Central Asia,0.0774,0.0774,2003,2003,1.0
+SARS,2002,East Asia & Pacific,-0.0211,-0.0211,2003,2004,2.0
+SARS,2002,South Asia,0.0979,0.0979,2003,2003,1.0
+SARS,2002,North America,-0.0157,-0.0157,2003,2004,2.0
+SARS,2002,World,0.0134,0.0134,2003,2003,1.0
+Financial crisis,2007,Latin America & Caribbean,0.113,0.113,2008,2008,1.0
+Financial crisis,2007,Middle East & North Africa,0.0002,0.0002,2008,2008,1.0
+Financial crisis,2007,Sub-Saharan Africa,0.0317,0.0033,2009,2008,1.0
+Financial crisis,2007,Europe & Central Asia,0.0241,0.0116,2009,2008,1.0
+Financial crisis,2007,East Asia & Pacific,0.0208,0.0208,2008,2008,1.0
+Financial crisis,2007,South Asia,-0.0404,-0.0404,2008,2009,2.0
+Financial crisis,2007,North America,-0.0514,-0.0809,2009,2011,4.0
+Financial crisis,2007,World,-0.0015,-0.0028,2009,2010,3.0
+COVID,2019,Latin America & Caribbean,-0.6027,-0.6027,2020,2023,4.0
+COVID,2019,Middle East & North Africa,-0.6618,-0.6618,2020,2023,4.0
+COVID,2019,Sub-Saharan Africa,-0.6329,-0.6329,2020,,
+COVID,2019,Europe & Central Asia,-0.6748,-0.6748,2020,,
+COVID,2019,East Asia & Pacific,-0.5244,-0.553,2021,,
+COVID,2019,South Asia,-0.5862,-0.5862,2020,2023,4.0
+COVID,2019,North America,-0.6107,-0.6107,2020,2023,4.0
+COVID,2019,World,-0.6023,-0.6023,2020,,

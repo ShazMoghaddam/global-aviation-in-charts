@@ -24,5 +24,10 @@ All notable changes to this project are listed here. The format follows [Keep a 
 - The SEC reader handles IFRS filers (20-F), with company events noted so big revenue moves are explained.
 - Rules for hand-collected tables (sources, jumps, duplicates, an airline's last year) checked by `python data/fetch.py --only manual` and the tests.
 
+- Findings for chapters 1 to 4 and 9 (`python findings/build.py`): flying against population and income, the regional shift, the hubs, head-to-head comparisons and shocks. Each key finding covers what the data shows, what it doesn't, why it matters, explanations, conclusions and uncertainty.
+  - Every number in the text is filled in from the data, and every statement the text makes in words is checked against the data; the build stops if one fails.
+  - Growth uses a chain index that ignores countries joining the data and one-year breaks in a country's series.
+  - The tables behind every chart are in `findings/tables/`.
+
 ### Fixed
 - The download cache gives pages whose address ends in "/" their own file, so a page and the pages beneath it no longer clash.
