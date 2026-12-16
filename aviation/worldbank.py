@@ -35,6 +35,8 @@ INDICATORS = {
     "ST.INT.RCPT.CD": "tourism_receipts_usd",
     "ST.INT.XPND.CD": "tourism_spending_usd",
     "ST.INT.TRNR.CD": "tourism_transport_receipts_usd",
+    # Exchange rate, to convert airlines' results to US dollars (yearly average)
+    "PA.NUS.FCRF": "usd_exchange_rate_lcu",
     # Climate: all CO2 from fossil fuels and industry, so aviation can be shown as a share
     "EN.GHG.CO2.MT.CE.AR5": "co2_total_mt",
 }

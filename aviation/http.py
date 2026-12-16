@@ -80,9 +80,15 @@ class Fetcher:
 
 
 def cache_key(url: str) -> str:
-    """Readable cache path: host/path, with a short hash when there is a query string."""
+    """Readable cache path: host/path, with a short hash when there is a query string.
+
+    A path ending in "/" is a folder-style page, so it is stored as "index" inside that folder;
+    otherwise the page and the pages beneath it would need the same name as a file and a folder.
+    """
     parts = urlsplit(url)
-    path = parts.path.lstrip("/") or "index"
+    path = parts.path.lstrip("/")
+    if not path or path.endswith("/"):
+        path += "index"
     if parts.query:
         digest = hashlib.sha256(parts.query.encode()).hexdigest()[:12]
         path = f"{path}__{digest}"

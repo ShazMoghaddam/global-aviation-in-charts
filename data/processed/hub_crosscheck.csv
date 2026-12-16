@@ -1,0 +1,8 @@
+hub,iata,year,official,hand_collected,difference_pct,hand_source_url
+SYD,SYD,2019,44428845,44400000,-0.06,https://www.sydneyairport.com.au/corporate/media/corporate-newsroom/sydney-airport-annual-traffic-performance-q4-2024
+SYD,SYD,2024,41460533,41400000,-0.15,https://moodiedavittreport.com/strong-q4-buoys-sydney-airport-full-year-passenger-traffic
+SYD,SYD,2025,42570668,42540000,-0.07,https://www.sydneyairport.com.au/corporate/media/corporate-newsroom/sydney-airport-traffic-and-operational-performance-q4-2025
+YYZ,YYZ,2019,49187804,50500000,2.67,https://www.torontopearson.com/en/corporate/media/press-releases/2020-03-26
+YYZ,YYZ,2023,43830389,44800000,2.21,https://www.insauga.com/46-8m-travellers-used-toronto-pearson-airport-in-mississauga-in-2024-report/
+YYZ,YYZ,2024,45825353,46800000,2.13,https://www.torontopearson.com/en/corporate/media/press-releases/2025-03-27
+YYZ,YYZ,2025,45998881,47300000,2.83,https://www.torontopearson.com/en/corporate/media/press-releases/2026-03-05

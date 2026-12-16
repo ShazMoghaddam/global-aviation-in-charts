@@ -1,0 +1,108 @@
+# Companies whose annual results come automatically from SEC filings (XBRL company facts).
+#
+# cik: the SEC's company ID. The fetch checks that the name the SEC returns contains `expect`,
+#   so a wrong ID fails loudly instead of quietly pulling another company.
+# revenue_tags: XBRL revenue tags in priority order. For each year the first tag with a value wins.
+#   Tags changed in 2018, when a new revenue accounting standard came in, so most companies need
+#   two or three.
+#
+# Older filings sometimes use other revenue and profit tags, so every company also falls back to
+# the tags in FALLBACK_REVENUE_TAGS and FALLBACK_NET_TAGS (aviation/sec.py) when its own have no value.
+#
+# events: mergers, spin-offs and restatements that move revenue for reasons other than demand.
+#   A test fails if revenue moves more than 25% in a year (outside 2020 to 2022) with no event here.
+# comparable_from: the first year whose revenue is comparable with later years (after a restatement).
+#
+# SEC company facts start around 2009, when filings became machine-readable. Earlier years are not
+# filled in.
+
+companies:
+  # Airlines (see data/manual/airlines.yaml)
+  delta:
+    name: Delta Air Lines
+    cik: 27904
+    expect: DELTA
+    sector: airline
+    revenue_tags: [Revenues, RevenueFromContractWithCustomerExcludingAssessedTax]
+  united:
+    name: United Airlines Holdings
+    cik: 100517
+    expect: UNITED
+    sector: airline
+    revenue_tags: [Revenues, RevenueFromContractWithCustomerExcludingAssessedTax]
+    events:
+      2010: United merged with Continental on 1 October 2010, so 2010 includes Continental for three months.
+      2011: The first full year with Continental.
+  american:
+    name: American Airlines Group
+    cik: 6201
+    expect: AMERICAN AIRLINES
+    sector: airline
+    revenue_tags: [Revenues, RevenueFromContractWithCustomerExcludingAssessedTax]
+    events:
+      2014: American merged with US Airways in December 2013, so 2014 is the first full year together.
+  southwest:
+    name: Southwest Airlines
+    cik: 92380
+    expect: SOUTHWEST
+    sector: airline
+    revenue_tags: [Revenues, RevenueFromContractWithCustomerExcludingAssessedTax]
+    events:
+      2011: Southwest bought AirTran in May 2011.
+
+  # The wider travel economy
+  booking:
+    name: Booking Holdings
+    cik: 1075531
+    expect: BOOKING
+    sector: online_travel
+    revenue_tags: [Revenues, RevenueFromContractWithCustomerExcludingAssessedTax]
+    events:
+      2023: Travel demand was still recovering from the pandemic.
+  expedia:
+    name: Expedia Group
+    cik: 1324424
+    expect: EXPEDIA
+    sector: online_travel
+    revenue_tags: [Revenues, RevenueFromContractWithCustomerExcludingAssessedTax]
+  marriott:
+    name: Marriott International
+    cik: 1048286
+    expect: MARRIOTT
+    sector: hotels
+    revenue_tags: [Revenues, RevenueFromContractWithCustomerExcludingAssessedTax]
+    events:
+      2017: Marriott bought Starwood in September 2016, so 2017 is the first full year together.
+  hilton:
+    name: Hilton Worldwide
+    cik: 1585689
+    expect: HILTON
+    sector: hotels
+    revenue_tags: [Revenues, RevenueFromContractWithCustomerExcludingAssessedTax]
+    comparable_from: 2015
+    events:
+      2015: >-
+        Hilton spun off Park Hotels & Resorts and Hilton Grand Vacations in January 2017, and later
+        filings restated 2015 and 2016 without them. Revenue before 2015 is not comparable.
+  boeing:
+    name: Boeing
+    cik: 12927
+    expect: BOEING
+    sector: aircraft_maker
+    revenue_tags: [Revenues, RevenueFromContractWithCustomerExcludingAssessedTax, SalesRevenueNet]
+    events:
+      2025: >-
+        Deliveries recovered after 2024, when a machinists' strike and limits on 737 production
+        after the January 2024 door-plug incident held them back.
+
+# Airbus is not SEC-registered. Its results and aircraft deliveries are hand-collected from its
+# annual reports into data/manual/company_results.csv, with a source on every row.
+  latam:
+    name: LATAM Airlines Group
+    cik: 1047716
+    expect: LATAM
+    sector: airline
+    taxonomy: ifrs-full
+    revenue_tags: [Revenue]
+    events:
+      2023: Recovery after the pandemic and the end of Chapter 11 restructuring (November 2022).
