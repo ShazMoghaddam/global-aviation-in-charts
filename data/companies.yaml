@@ -61,6 +61,11 @@ companies:
       2010: >-
         Then called Priceline.com. Revenue rose 31.9% as its international business (mainly
         Booking.com and Agoda) grew 69.5% (2010 results release, SEC exhibit 99.1).
+      2011: >-
+        Revenue rose 41.2%, led by Booking.com; international revenue grew 77.5% (2011 results
+        release, SEC exhibit 99.1).
+      2013: >-
+        Revenue rose 29.1%, mainly from Booking.com, plus KAYAK, bought in May 2013 (2013 10-K).
       2023: Travel demand was still recovering from the pandemic.
   expedia:
     name: Expedia Group
@@ -68,6 +73,10 @@ companies:
     expect: EXPEDIA
     sector: online_travel
     revenue_tags: [Revenues, RevenueFromContractWithCustomerExcludingAssessedTax]
+    events:
+      2016: >-
+        First full year with Orbitz (bought September 2015) and HomeAway (December 2015); revenue
+        rose about 32% (2016 10-K and results call).
   marriott:
     name: Marriott International
     cik: 1048286
