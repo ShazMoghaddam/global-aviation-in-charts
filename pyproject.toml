@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "global-aviation-in-charts"
+version = "0.1.0"
+description = "Thirty years of global aviation, airports, airlines, travel and climate, from open data, with scenarios to 2035 and 2045."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Shaz Moghaddam" }]
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "requests>=2.32",
+  "pyyaml>=6.0",
+  "bezel-charts==1.17.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+notebooks = ["jupyterlab>=4.2"]
+
+[project.urls]
+Homepage = "https://shazmoghaddam.github.io/"
+Repository = "https://github.com/ShazMoghaddam/global-aviation-in-charts"
+
+[tool.setuptools]
+packages = ["aviation"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+# Inline JSON-stat fixtures read better unwrapped.
+"tests/test_eurostat.py" = ["E501"]

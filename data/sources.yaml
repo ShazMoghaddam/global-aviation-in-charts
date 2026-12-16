@@ -1,0 +1,116 @@
+# The source register: where every processed file comes from, its licence, and what to keep in mind.
+# data/COVERAGE.md is built from this file plus the processed data. Tests check that every processed
+# file is listed here.
+
+processed:
+  countries.csv:
+    title: Countries and aggregates, with World Bank region, income group and capital coordinates
+    provider: World Bank API
+    url: https://api.worldbank.org/v2/country
+    licence: CC BY 4.0
+    caveats:
+      - Regions and income groups are the World Bank's current ones, applied to every year.
+      - Aggregates (World, regions, income groups) are marked with is_aggregate and are never mixed
+        with countries in country comparisons.
+
+  worldbank_indicators.csv:
+    title: Air traffic, economy, population, tourism and CO2 by country and year (long format)
+    provider: World Bank, World Development Indicators
+    url: https://data.worldbank.org/indicator/IS.AIR.PSGR
+    licence: CC BY 4.0
+    caveats:
+      - Air passengers, departures and freight come from ICAO via the World Bank. They are counted
+        by the country where the airline is registered, not where people fly, so a country with a
+        big hub airline (the UAE, Qatar, Singapore) carries far more passengers than it has people.
+      - ICAO fills in some non-reporting airlines with its own estimates, so recent years for some
+        countries are estimates rather than reported figures.
+      - For a country with one or two airlines, a single airline starting or closing can change the
+        total sharply. Big jumps for small countries are not read as trends.
+      - A passenger on a multi-stop flight with one flight number is counted once.
+      - GDP is in constant 2015 US dollars (and constant 2021 international dollars at purchasing
+        power parity), so years can be compared without inflation.
+      - Tourism figures come from UN Tourism. Their world totals stop earlier than the air data;
+        see the table above for the last year of each.
+
+  population_projections.csv:
+    title: Population estimates and projections to 2050
+    provider: World Bank, Population estimates and projections
+    url: https://api.worldbank.org/v2/sources/40
+    licence: CC BY 4.0
+    caveats:
+      - Years after the latest estimate are projections, not observations. They are used only as an
+        input to the scenarios, and the report labels them that way.
+
+  eurostat_country_passengers.csv:
+    title: Air passengers carried by reporting country in Europe (total, domestic, international)
+    provider: Eurostat (avia_paoc)
+    url: https://ec.europa.eu/eurostat/databrowser/view/avia_paoc/default/table
+    licence: Eurostat reuse policy (free reuse with acknowledgement)
+    caveats:
+      - Countries started reporting in different years, from 1993 onwards, so early totals for
+        Europe as a whole are incomplete. Comparisons over time use countries with a full record.
+      - The United Kingdom stops reporting after it left the EU. UK history continues from the CAA
+        (see the hand-collected data in a later stage).
+      - Counted at airports in the reporting country, whatever the airline's nationality, a
+        different view from the World Bank air series, which counts by airline.
+
+  eurostat_airport_traffic.csv:
+    title: Passengers carried and commercial passenger flights at Europe's main airports
+    provider: Eurostat (avia_paoa)
+    url: https://ec.europa.eu/eurostat/databrowser/view/avia_paoa/default/table
+    licence: Eurostat reuse policy (free reuse with acknowledgement)
+    caveats:
+      - Passengers carried at an airport count arrivals and departures; a transfer passenger is
+        counted at every airport they pass through.
+      - Airports enter the data when they report, so the number of airports grows over time.
+      - Passengers per flight (passengers divided by flights) is a measure of how full and how big
+        planes are on average. It cannot tell those two things apart.
+
+  climate_world_efficiency.csv:
+    title: World aviation passenger-km, freight, energy and carbon intensity, and CO2
+    provider: Our World in Data, based on Lee et al. (2021), Bergero et al. (2023) and the Global
+      Carbon Project
+    url: https://ourworldindata.org/grapher/aviation-demand-efficiency
+    licence: CC BY 4.0
+    caveats:
+      - Built by researchers from industry and fuel data, not measured directly. It is the
+        standard long-run series, but it is an estimate.
+      - 2021 is treated as provisional. The audit flags passenger-km doubling in 2021, a far bigger
+        rise than ICAO's passenger count shows for that year, so 2021 is checked against other
+        sources before it is used.
+      - CO2 only. Aviation's other warming effects (contrails, nitrogen oxides) are not included.
+
+  climate_world_co2_share.csv:
+    title: Aviation's share of all CO2 emissions worldwide
+    provider: Our World in Data, based on Lee et al. (2021), Bergero et al. (2023) and the Global
+      Carbon Project
+    url: https://ourworldindata.org/grapher/aviation-share-co2
+    licence: CC BY 4.0
+    caveats:
+      - A share of CO2, not of total warming. Including non-CO2 effects would make aviation's share
+        of warming larger.
+
+  climate_country_co2.csv:
+    title: Aviation CO2 by country, domestic flights and international departures, from 2013
+    provider: OECD, Air transport CO2 emissions (experimental)
+    url: https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD.SEEA/DSD_AIR_TRANSPORT@DF_AIR_TRANSPORT/1.1
+    licence: OECD terms and conditions (free reuse with acknowledgement)
+    caveats:
+      - Experimental statistics, modelled from flight-tracking data. The OECD may revise them.
+      - Uses the territorial view of UN climate inventories, international flights counted where
+        they depart. A country's airlines flying abroad are not added to it.
+      - Starts in 2013, so it covers the recent decade only. The long view uses the world series.
+
+# Planned sources that are not in the pipeline yet, with the reason.
+pending:
+  - name: US airline traffic (BTS T-100, from 1990)
+    status: The BTS TranStats site did not answer automated downloads from the build environment.
+      Next step is to check its official bulk download files, run from a normal machine.
+  - name: UK airports (CAA, from 1990)
+    status: 1990 to 2014 are scanned publications. Annual totals for the main airports will be
+      hand-collected with a source on every row.
+  - name: Major airports outside Europe
+    status: Hand-collected from each airport's own annual traffic figures (stage 2), with a source
+      URL on every row, because the full ACI dataset is not open.
+  - name: Airlines and travel companies (traffic and finances)
+    status: Hand-collected from annual reports, plus SEC filings for US-listed companies (stage 2).
