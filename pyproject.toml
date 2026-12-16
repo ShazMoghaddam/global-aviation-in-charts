@@ -30,7 +30,7 @@ Homepage = "https://shazmoghaddam.github.io/"
 Repository = "https://github.com/ShazMoghaddam/global-aviation-in-charts"
 
 [tool.setuptools]
-packages = ["aviation"]
+packages = ["aviation", "aviation.findings"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

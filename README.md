@@ -6,9 +6,9 @@
 
 Thirty years of global aviation, told through open data: how many people fly and where, the world's major airports and airlines, the travel economy around them, the technology that changed flying, and its impact on the climate. Then scenarios to 2035 and 2045, with honest ranges.
 
-> 🚧 **Work in progress.** Stages 1 and 2 of 6 are done: the data pipeline, the data audit, and the hub, airline and travel-company data. Findings, models, charts and the report site follow in later stages.
+> 🚧 **Work in progress.** Stages 1 to 3 of 6 are done: the data, the data audit, and the [first findings](findings/README.md) (chapters 1 to 4 and 9). The remaining findings, models, charts and the report site follow in later stages.
 
-**Contents:** [What it will cover](#what-it-will-cover) · [Principles](#principles) · [Data](#data) · [Run it](#run-it) · [Layout](#layout)
+**Contents:** [What it will cover](#what-it-will-cover) · [Findings so far](#findings-so-far) · [Principles](#principles) · [Data](#data) · [Run it](#run-it) · [Layout](#layout)
 
 ## What it will cover
 
@@ -24,6 +24,16 @@ Thirty years of global aviation, told through open data: how many people fly and
 10. **Scenarios to 2035 and 2045.**
 
 Every chart will be drawn with [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts), an open-source charting library by the author of this project.
+
+## Findings so far
+
+- **[Flying for everyone?](findings/01-flying-for-everyone.md)** Flying per person more than doubled from 1995 to 2019 and grew faster than income. High-income countries had 18% of the world's people and 61% of its air passengers.
+- **[Where the world flies](findings/02-where-the-world-flies.md)** North America's share of passengers fell from 43% to 23%; East Asia & Pacific became the biggest region.
+- **[The hubs](findings/03-the-hubs.md)** Since 2019, Doha, Denver and Dallas/Fort Worth grew most; Beijing Capital, Los Angeles and Hong Kong fell most. Shanghai Pudong and Guangzhou more than tripled from 2005 to 2019.
+- **[Head to head](findings/04-head-to-head.md)** Europe's south and east are well above 2019, while Germany and Sweden are still below.
+- **[Shocks](findings/09-shocks.md)** COVID cut world air travel by 60% in 2020. Hong Kong is still about 12% below 2018.
+
+Every number in the findings is computed from the data, and the build stops if the text says something the data no longer supports.
 
 ## Principles
 
@@ -59,15 +69,17 @@ git clone https://github.com/ShazMoghaddam/global-aviation-in-charts.git
 cd global-aviation-in-charts
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
-python data/fetch.py   # download, tidy and audit the data (a few minutes the first time)
+python data/fetch.py      # download, tidy and audit the data (a few minutes the first time)
+python findings/build.py  # compute the findings and write the chapters
 pytest
 ```
 
 ## Layout
 
 ```
-aviation/    pipeline code: downloader, sources, official hub readers, SEC reader, data audit
+aviation/    pipeline code: downloader, sources, official hub readers, SEC reader, data audit, findings
 data/        fetch script, source register, audit, processed CSVs, hand-collected tables (data/manual)
+findings/    the chapters, their templates and the tables behind every chart
 tests/       offline checks on the code, the processed data and the audit
 ```
 
