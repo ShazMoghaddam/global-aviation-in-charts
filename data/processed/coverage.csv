@@ -1,0 +1,33 @@
+file,series,first_year,last_year,entities,complete_pct,world_last_year,flags
+worldbank_indicators.csv,air_departures,1970,2023,185,70.9,2023,2020: -47%
+worldbank_indicators.csv,air_freight_mtkm,1970,2023,184,68.0,2023,
+worldbank_indicators.csv,air_passengers,1970,2023,185,70.9,2023,2020: -60%; 2022: +42%
+worldbank_indicators.csv,co2_total_mt,1970,2024,203,93.5,2024,
+worldbank_indicators.csv,gdp_per_person_ppp_2021,1990,2025,199,89.3,2025,
+worldbank_indicators.csv,gdp_per_person_usd_2015,1970,2025,213,93.3,2025,
+worldbank_indicators.csv,gdp_usd_2015,1970,2025,213,93.3,2025,
+worldbank_indicators.csv,population,1970,2025,217,100.0,2025,
+worldbank_indicators.csv,tourism_receipts_usd,1995,2020,203,73.7,2019,
+worldbank_indicators.csv,tourism_spending_usd,1995,2020,199,71.2,2019,
+worldbank_indicators.csv,tourism_transport_receipts_usd,1995,2020,172,60.9,2019,
+worldbank_indicators.csv,tourist_arrivals,1995,2020,203,83.0,2019,
+worldbank_indicators.csv,tourist_departures,1995,2020,133,41.6,2019,
+worldbank_indicators.csv,trade_share_of_gdp_pct,1970,2025,193,78.5,2025,
+worldbank_indicators.csv,urban_share_pct,1970,2025,217,100.0,2025,
+eurostat_country_passengers.csv,passengers_domestic,1993,2025,37,68.2,,
+eurostat_country_passengers.csv,passengers_international,1993,2025,37,71.1,,
+eurostat_country_passengers.csv,passengers_total,1993,2025,37,71.2,,
+eurostat_airport_traffic.csv,passengers,1993,2025,856,,,
+eurostat_airport_traffic.csv,flights,1993,2025,810,,,
+climate_world_efficiency.csv,passenger_km_bn,1990,2021,1,,2021,2020: -65%; 2021: +103%
+climate_world_efficiency.csv,freight_tonne_km_mn,1990,2021,1,,2021,
+climate_world_efficiency.csv,energy_mj_per_rtk,1990,2021,1,,2021,
+climate_world_efficiency.csv,co2_g_per_mj,1990,2021,1,,2021,
+climate_world_efficiency.csv,co2_g_per_rpk,1990,2021,1,,2021,
+climate_world_efficiency.csv,co2_gt,1990,2021,1,,2021,2020: -41%
+climate_world_co2_share.csv,share_pct,1940,2021,1,,2021,2020: -37%
+climate_country_co2.csv,co2_all_domestic,2013,2025,174,,2024,
+climate_country_co2.csv,co2_all_international_departing,2013,2025,191,,2024,2020: -57%; 2022: +45%
+climate_country_co2.csv,co2_passenger_domestic,2013,2024,174,,2024,2020: -36%
+climate_country_co2.csv,co2_passenger_international_departing,2013,2024,191,,2024,2020: -61%; 2022: +55%
+population_projections.csv,population (estimates and projections),2000,2050,217,,2050,
