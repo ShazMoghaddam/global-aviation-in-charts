@@ -58,6 +58,9 @@ companies:
     sector: online_travel
     revenue_tags: [Revenues, RevenueFromContractWithCustomerExcludingAssessedTax]
     events:
+      2010: >-
+        Then called Priceline.com. Revenue rose 31.9% as its international business (mainly
+        Booking.com and Agoda) grew 69.5% (2010 results release, SEC exhibit 99.1).
       2023: Travel demand was still recovering from the pandemic.
   expedia:
     name: Expedia Group
