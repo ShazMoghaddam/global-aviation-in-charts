@@ -16,3 +16,4 @@ conclude and what is uncertain. The tables behind every chart are in
 - [7. Technology and efficiency](07-technology-and-efficiency.md)
 - [8. Climate](08-climate.md)
 - [9. Shocks](09-shocks.md)
+- [10. Scenarios to 2035 and 2045](10-scenarios.md)

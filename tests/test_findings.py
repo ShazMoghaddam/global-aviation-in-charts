@@ -73,7 +73,7 @@ def test_readme_summary_numbers_come_from_the_chapters():
         if not link:
             continue
         chapter = (report.ROOT / link.group(1)).read_text(encoding="utf-8")
-        for n in re.findall(r"\d+(?:\.\d+)?%", line):
+        for n in re.findall(r"\d+(?:\.\d+)?%|\d+(?:\.\d+)? billion", line):
             if n not in chapter:
                 problems.append(f"{n} in '{line[:50]}...' is not in {link.group(1)}")
     assert not problems, "\n".join(problems)

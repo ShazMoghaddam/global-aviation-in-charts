@@ -5,7 +5,18 @@ from __future__ import annotations
 import pandas as pd
 
 from ..config import ROOT
-from . import airlines, climate, economy, flying, head_to_head, hubs, regions, shocks, technology
+from . import (
+    airlines,
+    climate,
+    economy,
+    flying,
+    head_to_head,
+    hubs,
+    regions,
+    scenarios,
+    shocks,
+    technology,
+)
 from .core import Chapter, render
 
 FINDINGS = ROOT / "findings"
@@ -22,6 +33,7 @@ CHAPTERS = [
     technology.build,
     climate.build,
     shocks.build,
+    scenarios.build,
 ]
 
 

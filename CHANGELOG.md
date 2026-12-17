@@ -29,6 +29,8 @@ All notable changes to this project are listed here. The format follows [Keep a 
   - Growth uses a chain index that ignores countries joining the data and one-year breaks in a country's series.
   - The tables behind every chart are in `findings/tables/`.
 - Findings for chapters 5 to 8: airline margins and recovery (compared by margin, so no currency conversion; dollars only for size, labelled as converted), tourism and the travel companies, Boeing against Airbus, efficiency, and aviation's CO2 by world, country and person.
+- Forecasts and scenarios (chapter 10): an income model for each region, checked against a trend model and a machine-learning model on a backtest from 2004 to 2019; a central forecast to 2035 with 80% and 95% ranges, low, central and high scenarios to 2045, and CO2 under three efficiency paces. Every assumption is in `models/assumptions.yaml`, and `models/README.md` explains the methods.
+- scikit-learn added as a dependency (for the machine-learning cross-check).
 
 ### Fixed
 - The download cache gives pages whose address ends in "/" their own file, so a page and the pages beneath it no longer clash.
