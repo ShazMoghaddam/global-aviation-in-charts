@@ -1,0 +1,204 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ShazMoghaddam/bezel-film/main/schema/film.schema.json",
+  "spec": 1,
+  "title": "Global Aviation in Charts: 30 years of flying, and where it goes next",
+  "style": "dark-keynote",
+  "format": {
+    "preset": "linkedin-mobile"
+  },
+  "voice": {
+    "engine": "kokoro",
+    "gender": "female"
+  },
+  "music": {
+    "source": "generated",
+    "mood": "epic"
+  },
+  "captions": true,
+  "cover": {
+    "scene": "report"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "map",
+      "heading": "4.5 billion passengers in 2019",
+      "focus": "world",
+      "arcs": [
+        {
+          "from": "New York",
+          "to": "London"
+        },
+        {
+          "from": "London",
+          "to": "Dubai"
+        },
+        {
+          "from": "Dubai",
+          "to": "Singapore"
+        },
+        {
+          "from": "Singapore",
+          "to": "Tokyo"
+        },
+        {
+          "from": "Los Angeles",
+          "to": "Tokyo"
+        },
+        {
+          "from": "Doha",
+          "to": "Sydney"
+        }
+      ],
+      "narration": "In 2019, airlines carried four and a half billion passengers. More than three times as many as in 1995."
+    },
+    {
+      "id": "report",
+      "type": "custom",
+      "file": "scenes/report.js",
+      "props": {
+        "name": "Global Aviation in Charts",
+        "facts": [
+          "30 years",
+          "10 chapters",
+          "40+ charts"
+        ],
+        "board": "GLOBAL AVIATION",
+        "rows": [
+          [
+            "01",
+            "FLYING FOR EVERYONE?"
+          ],
+          [
+            "03",
+            "THE HUBS"
+          ],
+          [
+            "05",
+            "THE AIRLINES"
+          ],
+          [
+            "08",
+            "CLIMATE"
+          ],
+          [
+            "09",
+            "SHOCKS"
+          ],
+          [
+            "10",
+            "SCENARIOS"
+          ]
+        ]
+      },
+      "narration": "Global Aviation in Charts tells that story, in ten chapters and more than forty charts.",
+      "sounds": [
+        {
+          "at": 0.3,
+          "sound": "sweep",
+          "gain": 0.4
+        }
+      ]
+    },
+    {
+      "id": "unequal",
+      "type": "stat",
+      "value": "61%",
+      "label": "of the world's air passengers",
+      "context": "from high-income countries, home to 18% of its people",
+      "narration": "High-income countries hold eighteen percent of the world's people, but sixty-one percent of its air passengers."
+    },
+    {
+      "id": "covid",
+      "type": "stat",
+      "value": "−60%",
+      "label": "world air passengers in 2020",
+      "context": "Hong Kong is still 12% below 2018",
+      "narration": "Then COVID cut world air travel by sixty percent in a single year."
+    },
+    {
+      "id": "climate",
+      "type": "chart",
+      "chart": {
+        "type": "bars",
+        "heading": "Cleaner planes, more flying · change, 1995 to 2019",
+        "suffix": "%",
+        "values": [
+          270,
+          -47,
+          81
+        ],
+        "labels": [
+          "Passenger-km",
+          "CO2 per passenger-km",
+          "Total CO2"
+        ],
+        "options": {
+          "color": "#4C8DFF,#2EC4B6,#FF5D73",
+          "show-values": true
+        }
+      },
+      "narration": "Planes nearly halved their CO2 per passenger-kilometre. But flying grew faster, so emissions still rose eighty-one percent."
+    },
+    {
+      "id": "forecast",
+      "type": "chart",
+      "chart": {
+        "type": "bars",
+        "heading": "World passengers, billions · 2035 and 2045 forecast",
+        "values": [
+          4.5,
+          4.3,
+          8.4,
+          11.8
+        ],
+        "labels": [
+          "2019",
+          "2023",
+          "2035",
+          "2045"
+        ],
+        "options": {
+          "color": "#9B5DE5,#FF5D73,#FFB020,#2EC4B6",
+          "show-values": true,
+          "decimals": 1
+        }
+      },
+      "narration": "By 2035, the central forecast is about eight point four billion passengers, with Asia leading the growth."
+    },
+    {
+      "id": "built",
+      "type": "points",
+      "heading": "How it's built",
+      "points": [
+        "Open data: World Bank, Eurostat, OECD, SEC",
+        "Forecasts tested against the past",
+        "Machine learning as a cross-check",
+        "Every finding says what the data can't show"
+      ],
+      "narration": "It's built on open data, with forecasts tested against the past, and honest about what the data can't show."
+    },
+    {
+      "id": "read",
+      "type": "outro",
+      "title": "Read the full report",
+      "links": [
+        "Free on GitHub Pages",
+        "github.com/ShazMoghaddam",
+        "Charts by Bezel Charts"
+      ],
+      "narration": "Read the full report, with every chart drawn by Bezel Charts.",
+      "url": "https://shazmoghaddam.github.io/global-aviation-in-charts/"
+    },
+    {
+      "id": "signature",
+      "type": "outro",
+      "title": "Designed and developed by Shaz Moghaddam · London",
+      "links": [
+        "shazmoghaddam.github.io",
+        "linkedin.com/in/shazmoghaddam"
+      ],
+      "narration": "Designed and developed by Shaz Moghaddam."
+    }
+  ]
+}
