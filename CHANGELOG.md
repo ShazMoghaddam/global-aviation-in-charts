@@ -4,6 +4,8 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-17
+
 ### Added
 - Data pipeline (`python data/fetch.py`): a polite, cached downloader and tidy CSVs from open sources, with no API keys.
   - World Bank: air passengers, departures and freight (from ICAO), GDP, population, urban share, trade, tourism and total CO2, by country from 1970.
@@ -34,10 +36,11 @@ All notable changes to this project are listed here. The format follows [Keep a 
 - The report site (`python report/build.py`, served from `docs/` by GitHub Pages) in the "Departures" style: a departures-board home page with split-flap headline numbers, and one page per chapter built from the findings, so the site and the findings can never disagree.
   - 40+ Bezel Charts in dark and light themes, with each region, airline and model keeping its colour throughout; every chart has alt text and a data snapshot in `charts/`. Needs Bezel Charts 1.18.1 for the board panel themes and for horizontal bars that drop below zero.
   - The World Map embedded in chapter 8, shaded by aviation CO2 per person.
-  - Self-hosted fonts (Bebas Neue, IBM Plex Sans and IBM Plex Mono), a light and dark switch, and the two-tone diagonal footer in this project's blue.
+  - Self-hosted fonts (Bebas Neue, IBM Plex Sans and IBM Plex Mono), light and dark themes that follow the reader's device setting, and the two-tone diagonal footer in this project's blue, with links to the website, LinkedIn and GitHub and the credits for Bezel Charts and the World Map.
   - Tests that the site is up to date, complete, accessible and loads nothing from other websites except the map.
 - README banner and social preview drawn from the headline numbers (`python report/images.py`).
 - Python-Markdown added as a dependency (for the chapter pages).
+- Redraw charts workflow: on Dependabot's bezel-charts pull requests it redraws the charts, commits them to the same pull request and runs the checks again. It stops without committing if anything other than the charts changes. It uses the shared workflow from Bezel Charts.
 
 ### Fixed
 - The download cache gives pages whose address ends in "/" their own file, so a page and the pages beneath it no longer clash.

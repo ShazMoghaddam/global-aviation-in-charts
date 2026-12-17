@@ -53,8 +53,9 @@ def test_every_image_has_alt_text_and_every_page_a_language():
 
 def test_nothing_is_loaded_from_another_website_except_the_world_map():
     for path, html in pages().items():
-        for url in re.findall(r'(?:src|href)="(https?://[^"]+)"', html):
-            tag = html[: html.find(url)].rsplit("<", 1)[-1]
+        for match in re.finditer(r'(?:src|href)="(https?://[^"]+)"', html):
+            url = match.group(1)
+            tag = html[: match.start()].rsplit("<", 1)[-1]
             if tag.startswith("a "):
                 continue  # ordinary links are fine
             assert url.startswith(site.WORLD_MAP), (path, url)
