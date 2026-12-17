@@ -128,7 +128,12 @@ def build() -> Chapter:
 
 def short_name(country: str) -> str:
     """World Bank names as people say them."""
-    return country.replace("Turkiye", "Türkiye").replace(", Rep.", "").replace(" SAR, China", "")
+    return (
+        country.replace("Russian Federation", "Russia")
+        .replace("Turkiye", "Türkiye")
+        .replace(", Rep.", "")
+        .replace(" SAR, China", "")
+    )
 
 
 def ordinal(n: int) -> str:

@@ -6,7 +6,7 @@
 
 Thirty years of global aviation, told through open data: how many people fly and where, the world's major airports and airlines, the travel economy around them, the technology that changed flying, and its impact on the climate. Then scenarios to 2035 and 2045, with honest ranges.
 
-> 🚧 **Work in progress.** Stages 1 to 3 of 6 are done: the data, the data audit, and the [first findings](findings/README.md) (chapters 1 to 4 and 9). The remaining findings, models, charts and the report site follow in later stages.
+> 🚧 **Work in progress.** Stages 1 to 4 of 6 are done: the data, the data audit, and the [findings](findings/README.md) for chapters 1 to 9. The forecasts, charts and the report site follow in the last two stages.
 
 **Contents:** [What it will cover](#what-it-will-cover) · [Findings so far](#findings-so-far) · [Principles](#principles) · [Data](#data) · [Run it](#run-it) · [Layout](#layout)
 
@@ -31,6 +31,10 @@ Every chart will be drawn with [Bezel Charts](https://github.com/ShazMoghaddam/b
 - **[Where the world flies](findings/02-where-the-world-flies.md)** North America's share of passengers fell from 43% to 23%; East Asia & Pacific became the biggest region.
 - **[The hubs](findings/03-the-hubs.md)** Since 2019, Doha, Denver and Dallas/Fort Worth grew most; Beijing Capital, Los Angeles and Hong Kong fell most. Shanghai Pudong and Guangzhou more than tripled from 2005 to 2019.
 - **[Head to head](findings/04-head-to-head.md)** Europe's south and east are well above 2019, while Germany and Sweden are still below.
+- **[The airlines](findings/05-the-airlines.md)** The Gulf airlines earn the highest margins (Qatar 18%, Emirates 17%). Southwest out-earned the big US network airlines every year from 2008 to 2019, and has trailed them every year since 2022.
+- **[Beyond the runway](findings/06-beyond-the-runway.md)** Booking earns about twice the margin of the best airline. Boeing lost money every year from 2019 to 2024.
+- **[Technology and efficiency](findings/07-technology-and-efficiency.md)** CO2 per passenger-km fell 47% from 1995 to 2019, all from using less fuel, not cleaner fuel.
+- **[Climate](findings/08-climate.md)** Aviation's CO2 still rose 81% from 1995 to 2019. The US produces 25% of it.
 - **[Shocks](findings/09-shocks.md)** COVID cut world air travel by 60% in 2020. Hong Kong is still about 12% below 2018.
 
 Every number in the findings is computed from the data, and the build stops if the text says something the data no longer supports.

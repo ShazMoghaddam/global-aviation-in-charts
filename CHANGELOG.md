@@ -28,6 +28,7 @@ All notable changes to this project are listed here. The format follows [Keep a 
   - Every number in the text is filled in from the data, and every statement the text makes in words is checked against the data; the build stops if one fails.
   - Growth uses a chain index that ignores countries joining the data and one-year breaks in a country's series.
   - The tables behind every chart are in `findings/tables/`.
+- Findings for chapters 5 to 8: airline margins and recovery (compared by margin, so no currency conversion; dollars only for size, labelled as converted), tourism and the travel companies, Boeing against Airbus, efficiency, and aviation's CO2 by world, country and person.
 
 ### Fixed
 - The download cache gives pages whose address ends in "/" their own file, so a page and the pages beneath it no longer clash.
