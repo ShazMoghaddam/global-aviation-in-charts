@@ -26,6 +26,10 @@ DOCS = ROOT / "docs"
 ASSETS = ROOT / "report" / "assets"
 CHART_SNAPSHOTS = ROOT / "charts"
 GITHUB = "https://github.com/ShazMoghaddam/global-aviation-in-charts"
+WEBSITE = "https://shazmoghaddam.github.io/"
+LINKEDIN = "https://www.linkedin.com/in/shazmoghaddam/"
+BEZEL_CHARTS = "https://github.com/ShazMoghaddam/bezel-charts"
+WORLD_MAP_REPO = "https://github.com/ShazMoghaddam/world-map"
 SITE = "https://shazmoghaddam.github.io/global-aviation-in-charts/"
 TITLE = "Global Aviation in Charts"
 YEAR = 2026
@@ -88,6 +92,13 @@ def flaps(text: str, cls: str = "", delay: int | None = None) -> str:
 # ── Page frame ─────────────────────────────────────────────────────────────────────────────────
 
 
+# The chapters menu arrow: a chevron that points down, and up while the menu is open.
+CHEVRON = (
+    '<svg class="chevron" viewBox="0 0 12 8" width="12" height="8" aria-hidden="true" '
+    'focusable="false"><path d="M1.5 1.5 6 6l4.5-4.5"/></svg>'
+)
+
+
 def topbar(current: int | None) -> str:
     items = []
     for p in pages():
@@ -100,42 +111,48 @@ def topbar(current: int | None) -> str:
     <a class="brand" href="./">Global Aviation <span>in Charts</span></a>
     <nav aria-label="Chapters">
       <details class="chapters-menu">
-        <summary>Chapters</summary>
+        <summary>Chapters{CHEVRON}</summary>
         <ol>{"".join(items)}</ol>
       </details>
-      <button class="theme-toggle" type="button" aria-label="Light theme">
-        <span class="when-dark">Light</span><span class="when-light">Dark</span>
-      </button>
     </nav>
   </div>
 </header>"""
 
 
 def footer() -> str:
-    legal = f"""<div class="footer-inner"><div class="footer-legal">
-      <p>© {YEAR} Shaz Moghaddam · London</p>
-      <p>Code: MIT licence</p>
-      <p>Data: each source's own licence</p>
-    </div></div>"""
+    """The two-tone diagonal footer. It is drawn twice, once per tone, and the copy over the
+    triangle is clipped to it; that copy's links stay clickable there but out of the tab order."""
+
+    def legal(copy: bool) -> str:
+        skip = ' tabindex="-1"' if copy else ""
+
+        def link(url: str, text: str) -> str:
+            return f'<a href="{url}"{skip}>{text}</a>'
+
+        return f"""<div class="footer-inner">
+      <p class="footer-links">{link(WEBSITE, "Website")}<span aria-hidden="true"> · </span>\
+{link(LINKEDIN, "LinkedIn")}<span aria-hidden="true"> · </span>{link(GITHUB, "GitHub")}</p>
+      <div class="footer-legal">
+        <p>© {YEAR} Shaz Moghaddam · London</p>
+        <p><span>Charts: {link(BEZEL_CHARTS, "Bezel Charts")}</span><span class="sep"> · </span>\
+<span>Map: {link(WORLD_MAP_REPO, "World Map")}</span></p>
+        <p><span>Code: MIT licence</span><span class="sep"> · </span>\
+<span>Data: each source's own licence</span></p>
+      </div>
+    </div>"""
+
     return f"""<footer>
-  <div class="ft-layer ft-layer--base">{legal}</div>
-  <div class="ft-layer ft-layer--tri" aria-hidden="true">{legal}</div>
+  <div class="ft-layer ft-layer--base">{legal(False)}</div>
+  <div class="ft-layer ft-layer--tri" aria-hidden="true">{legal(True)}</div>
   <p class="footer-tag">Designed and developed by Shaz Moghaddam · London</p>
 </footer>"""
 
 
-def credit() -> str:
-    return (
-        '<p class="credit">Charts by <a href="https://github.com/ShazMoghaddam/bezel-charts">'
-        "Bezel Charts</a> by Shaz Moghaddam. Code, data and methods on "
-        f'<a href="{GITHUB}">GitHub</a>.</p>'
-    )
-
-
-# Runs before the page draws, so a reader who picked the light theme never sees a dark flash.
+# Follows the reader's device setting (light or dark). It runs before the page draws, so a reader
+# on a light device never sees a dark flash; with scripts off the page stays dark.
 THEME_SCRIPT = (
-    'try{var t=localStorage.getItem("gaic-theme");'
-    'if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}'
+    'try{if(matchMedia("(prefers-color-scheme: light)").matches)'
+    'document.documentElement.setAttribute("data-theme","light")}catch(e){}'
 )
 
 
@@ -166,7 +183,6 @@ def frame(title: str, description: str, body: str, current: int | None, path: st
 <main id="main">
 {body}
 </main>
-{credit()}
 {footer()}
 <script src="assets/site.js" defer></script>
 </body>

@@ -1,24 +1,21 @@
-/* Global Aviation in Charts: theme switch, split-flap letters and the footer diagonal.
+/* Global Aviation in Charts: theme, split-flap letters and the footer diagonal.
    No libraries. Everything still works with this file blocked: the page shows the final
-   letters, the dark theme and a 9 degree footer tag. */
+   letters, the theme the device asked for and a 9 degree footer tag. */
 
 (function () {
     "use strict";
     var root = document.documentElement;
 
-    /* ── Theme: dark by default, remembered when the browser allows it ── */
-    function remember(theme) {
-        try { localStorage.setItem("gaic-theme", theme); } catch (e) { /* private mode */ }
+    /* ── Theme: follows the reader's device setting, light or dark, and changes with it ── */
+    var scheme = window.matchMedia ? window.matchMedia("(prefers-color-scheme: light)") : null;
+    var themeChanged = [];
+    function applyTheme() {
+        root.setAttribute("data-theme", scheme && scheme.matches ? "light" : "dark");
+        themeChanged.forEach(function (fn) { fn(); });
     }
-    var toggle = document.querySelector(".theme-toggle");
-    if (toggle) {
-        toggle.addEventListener("click", function () {
-            var next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
-            root.setAttribute("data-theme", next);
-            toggle.setAttribute("aria-pressed", next === "light" ? "true" : "false");
-            remember(next);
-        });
-        toggle.setAttribute("aria-pressed", root.getAttribute("data-theme") === "light" ? "true" : "false");
+    if (scheme) {
+        if (scheme.addEventListener) scheme.addEventListener("change", applyTheme);
+        else if (scheme.addListener) scheme.addListener(applyTheme); /* older Safari */
     }
 
     /* ── Close the chapters menu on Escape or an outside click ── */
@@ -98,7 +95,7 @@
         window.addEventListener("message", function (e) {
             if (e.source === frame.contentWindow && e.data && e.data.type === "ready") send();
         });
-        if (toggle) toggle.addEventListener("click", send);
+        themeChanged.push(send);
     });
 
     /* ── Tilt the footer tag to the footer's diagonal ── */
