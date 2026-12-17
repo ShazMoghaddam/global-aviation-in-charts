@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import math
+
 import pandas as pd
 
 from ..config import ROOT
@@ -49,17 +51,33 @@ def build_all() -> list[Chapter]:
     return chapters
 
 
+SIGNIFICANT = 6
+
+
+def significant(x: float, digits: int = SIGNIFICANT) -> float:
+    """Round to a number of significant figures (1234567.8 -> 1234570.0 at 6)."""
+    if pd.isna(x) or x == 0:
+        return x
+    return round(x, digits - 1 - math.floor(math.log10(abs(x))))
+
+
 def tidy(df: pd.DataFrame) -> pd.DataFrame:
-    """Whole numbers without '.0', ratios to 4 decimal places, so the CSVs read cleanly."""
+    """Readable CSVs that are the same on every computer.
+
+    Whole numbers lose their '.0'. Other numbers keep 6 significant figures: far more than any
+    chart needs, and few enough that tiny floating-point differences between machines (an
+    Apple chip against an Intel one, say) never change a file.
+    """
     out = df.copy()
     for col in out.columns:
         s = out[col]
         if pd.api.types.is_float_dtype(s):
-            whole = s.dropna()
-            if len(whole) and (whole.abs() >= 1000).all() and (whole == whole.round()).all():
-                out[col] = s.round().astype("Int64")
+            rounded = s.map(significant)
+            values = rounded.dropna()
+            if len(values) and (values.abs() >= 1000).all() and (values == values.round()).all():
+                out[col] = rounded.round().astype("Int64")
             else:
-                out[col] = s.round(4)
+                out[col] = rounded
     return out
 
 
