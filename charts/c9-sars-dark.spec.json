@@ -1,0 +1,71 @@
+{
+  "options": {
+    "color": [
+      "#FF8A5B",
+      "#5EE6C8"
+    ],
+    "decimals": 0,
+    "heading": "Airport passengers in 2003 vs the same month of 2002 · %",
+    "height": 320,
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May",
+      "Jun",
+      "Jul",
+      "Aug",
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec"
+    ],
+    "series": [
+      "Hong Kong",
+      "Singapore"
+    ],
+    "suffix": "%",
+    "theme": {
+      "base": "dark",
+      "bezel": "#000000",
+      "fg": "#f4efe6",
+      "grid": "#2a2722",
+      "muted": "#9a948a",
+      "tile": "#131313"
+    },
+    "values": [
+      [
+        13,
+        0,
+        -14,
+        -69,
+        -80,
+        -57,
+        -19,
+        -5,
+        -4,
+        -5,
+        0,
+        0
+      ],
+      [
+        9,
+        2,
+        -11,
+        -50,
+        -58,
+        -38,
+        -14,
+        -10,
+        -4,
+        -4,
+        2,
+        -2
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

@@ -1,0 +1,14 @@
+airline,name,year_end,first_covid_year,worst_margin,worst_year,revenue_back_to_2019
+latam,LATAM Airlines Group,12,2020,-1.15455,2020,2023
+iag,International Airlines Group,12,2020,-0.951319,2020,2023
+delta,Delta Air Lines,12,2020,-0.729395,2020,2022
+ana,ANA Holdings,3,2021,-0.637827,2021,2025
+american,American Airlines,12,2020,-0.601084,2020,2022
+lufthansa,Lufthansa Group,12,2020,-0.541099,2020,2024
+ryanair,Ryanair Group,3,2021,-0.513143,2021,2020
+emirates,Emirates,3,2021,-0.485692,2021,2023
+southwest,Southwest Airlines,12,2020,-0.421751,2020,2022
+united,United Airlines,12,2020,-0.414132,2020,2022
+air_france_klm,Air France-KLM,12,2020,-0.410173,2020,2023
+qantas,Qantas Group,6,2021,-0.336704,2021,2023
+cathay,Cathay Pacific,12,2020,-0.249393,2020,2025

@@ -1,0 +1,53 @@
+{
+  "options": {
+    "color": [
+      "#9FA1FF",
+      "#9FA1FF",
+      "#F675A8",
+      "#F675A8",
+      "#5EE6C8",
+      "#5EE6C8",
+      "#FFC857",
+      "#FFC857"
+    ],
+    "decimals": 0,
+    "heading": "Airport pairs, 2025 vs 2019 · %",
+    "height": 420,
+    "horizontal": true,
+    "labels": [
+      "Charles de Gaulle",
+      "Orly",
+      "Frankfurt",
+      "Munich",
+      "Madrid",
+      "Barcelona",
+      "Rome Fiumicino",
+      "Milan Malpensa"
+    ],
+    "showValues": true,
+    "suffix": "%",
+    "theme": {
+      "base": "dark",
+      "bezel": "#000000",
+      "fg": "#f4efe6",
+      "grid": "#2a2722",
+      "muted": "#9a948a",
+      "tile": "#131313"
+    },
+    "values": [
+      [
+        -5,
+        10,
+        -10,
+        -9,
+        14,
+        11,
+        17,
+        9
+      ]
+    ],
+    "width": 372
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

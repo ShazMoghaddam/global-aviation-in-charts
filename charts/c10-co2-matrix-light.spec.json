@@ -1,0 +1,46 @@
+{
+  "options": {
+    "decimals": 2,
+    "heading": "Aviation CO2 in 2045 · billion tonnes (2019: 1.03)",
+    "height": 300,
+    "labels": [
+      "Slow efficiency",
+      "Central efficiency",
+      "Fast efficiency"
+    ],
+    "rows": [
+      "High traffic",
+      "Central traffic",
+      "Low traffic"
+    ],
+    "showValues": true,
+    "theme": {
+      "base": "light",
+      "bezel": "#000000",
+      "fg": "#141414",
+      "grid": "#e6e0d4",
+      "muted": "#5d5850",
+      "tile": "#fffdf8"
+    },
+    "values": [
+      [
+        2.7,
+        2.25,
+        1.77
+      ],
+      [
+        2.1,
+        1.75,
+        1.38
+      ],
+      [
+        1.64,
+        1.36,
+        1.07
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "matrix"
+}

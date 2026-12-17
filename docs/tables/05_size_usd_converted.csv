@@ -1,0 +1,18 @@
+airline,name,group,year,currency,revenue_local_mn,usd_per_unit,revenue_usd_bn_converted
+delta,Delta Air Lines,False,2025,USD,63364.0,1.0,63.364
+united,United Airlines,False,2025,USD,59070.0,1.0,59.07
+american,American Airlines,False,2025,USD,54633.0,1.0,54.633
+lufthansa,Lufthansa Group,True,2025,EUR,39597.0,1.12998,44.7439
+iag,International Airlines Group,True,2025,EUR,33213.0,1.12998,37.5301
+air_france_klm,Air France-KLM,True,2025,EUR,33007.0,1.12998,37.2974
+emirates,Emirates,False,2025,AED,127936.0,0.272294,34.8362
+southwest,Southwest Airlines,False,2025,USD,28063.0,1.0,28.063
+china_southern,China Southern Airlines,False,2025,CNY,182256.0,0.139085,25.3491
+turkish,Turkish Airlines,False,2025,USD,24100.0,1.0,24.1
+ryanair,Ryanair Group,True,2025,EUR,13948.5,1.12998,15.7616
+qantas,Qantas Group,True,2025,AUD,23823.0,0.64433,15.3499
+ana,ANA Holdings,True,2025,JPY,2261860.0,0.0066819,15.1135
+cathay,Cathay Pacific,False,2025,HKD,116766.0,0.128253,14.9756
+singapore,Singapore Airlines Group,True,2025,SGD,19539.8,0.764848,14.945
+latam,LATAM Airlines Group,True,2025,USD,14265.1,1.0,14.2651
+indigo,IndiGo,False,2025,INR,808029.0,0.0114734,9.27081

@@ -1,0 +1,57 @@
+{
+  "options": {
+    "color": [
+      "#9FA1FF",
+      "#F675A8",
+      "#5EE6C8",
+      "#FFC857",
+      "#7CC4FF",
+      "#FF8A5B",
+      "#9FA1FF",
+      "#F675A8",
+      "#5EE6C8",
+      "#FFC857",
+      "#2a2722"
+    ],
+    "decimals": 0,
+    "heading": "Aviation CO2, 2024 · million tonnes",
+    "height": 380,
+    "labels": [
+      "United States",
+      "China",
+      "United Kingdom",
+      "Japan",
+      "UAE",
+      "India",
+      "Germany",
+      "Spain",
+      "France",
+      "Australia",
+      "Rest of the world"
+    ],
+    "theme": {
+      "base": "dark",
+      "bezel": "#000000",
+      "fg": "#f4efe6",
+      "grid": "#2a2722",
+      "muted": "#9a948a",
+      "tile": "#131313"
+    },
+    "values": [
+      224,
+      110,
+      34,
+      29,
+      27,
+      25,
+      25,
+      22,
+      21,
+      21,
+      348
+    ],
+    "width": 372
+  },
+  "spec": "bezel-charts/1",
+  "type": "treemap"
+}

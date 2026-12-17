@@ -96,7 +96,7 @@ def build() -> Chapter:
         g: (group_index[g][PEAK] / group_index[g][FROM]) / (group_pop[g][PEAK] / group_pop[g][FROM])
         for g in data.INCOME_ORDER
     }
-    f["high_pp_2019"] = number(by.loc[PEAK, "High income"], 1)
+    f["high_pp_2019"] = number(by.loc[PEAK, "High income"])
     f["upper_pp_2019"] = number(by.loc[PEAK, "Upper middle income"])
     f["lower_pp_2019"] = number(by.loc[PEAK, "Lower middle income"])
     f["low_pp_2019"] = number(by.loc[PEAK, "Low income"])

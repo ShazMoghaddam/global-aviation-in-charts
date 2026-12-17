@@ -1,0 +1,51 @@
+{
+  "options": {
+    "color": [
+      "#5EE6C8",
+      "#7CC4FF",
+      "#FFC857",
+      "#F675A8",
+      "#C6D365",
+      "#FF8A5B",
+      "#9FA1FF"
+    ],
+    "decimals": 2,
+    "goal": 1,
+    "goalLabel": "In step with income",
+    "heading": "% more flying per 1% more income, 1995 to 2019",
+    "height": 340,
+    "horizontal": true,
+    "labels": [
+      "Latin America",
+      "Europe & C. Asia",
+      "Middle East & N. Africa",
+      "South Asia",
+      "Sub-Saharan Africa",
+      "East Asia & Pac.",
+      "North America"
+    ],
+    "showValues": true,
+    "theme": {
+      "base": "dark",
+      "bezel": "#000000",
+      "fg": "#f4efe6",
+      "grid": "#2a2722",
+      "muted": "#9a948a",
+      "tile": "#131313"
+    },
+    "values": [
+      [
+        2.68,
+        2.51,
+        2.14,
+        1.96,
+        1.66,
+        1.29,
+        0.86
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

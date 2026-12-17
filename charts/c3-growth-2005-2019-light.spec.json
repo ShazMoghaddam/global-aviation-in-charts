@@ -1,0 +1,67 @@
+{
+  "options": {
+    "color": [
+      "#EE6431",
+      "#EE6431",
+      "#EE6431",
+      "#EE6431",
+      "#EE6431",
+      "#2F8FE0",
+      "#EE6431",
+      "#6E70F0",
+      "#2F8FE0",
+      "#2F8FE0",
+      "#2F8FE0",
+      "#2F8FE0"
+    ],
+    "decimals": 1,
+    "goal": 1,
+    "goalLabel": "No growth",
+    "heading": "Passengers in 2019 vs 2005 · times as many",
+    "height": 420,
+    "horizontal": true,
+    "labels": [
+      "Shanghai Pudong",
+      "Guangzhou Baiyun",
+      "Beijing Capital",
+      "Singapore Changi",
+      "Hong Kong",
+      "Amsterdam Schiphol",
+      "Sydney Kingsford Smith",
+      "New York JFK",
+      "Madrid-Barajas",
+      "Paris Charles de Gaulle",
+      "Frankfurt",
+      "London Heathrow"
+    ],
+    "showValues": true,
+    "suffix": "×",
+    "theme": {
+      "base": "light",
+      "bezel": "#000000",
+      "fg": "#141414",
+      "grid": "#e6e0d4",
+      "muted": "#5d5850",
+      "tile": "#fffdf8"
+    },
+    "values": [
+      [
+        3.2,
+        3.1,
+        2.4,
+        2.2,
+        1.8,
+        1.6,
+        1.6,
+        1.5,
+        1.4,
+        1.4,
+        1.4,
+        1.2
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

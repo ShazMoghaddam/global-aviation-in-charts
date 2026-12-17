@@ -1,0 +1,45 @@
+{
+  "options": {
+    "color": [
+      "#B79CFF",
+      "#9FA1FF",
+      "#7CC4FF",
+      "#5EE6C8",
+      "#FF8A5B",
+      "#C6D365"
+    ],
+    "decimals": 2,
+    "heading": "Passengers per person, 2019",
+    "height": 320,
+    "labels": [
+      "Oceania",
+      "North America",
+      "Europe",
+      "South America",
+      "Asia",
+      "Africa"
+    ],
+    "showValues": true,
+    "theme": {
+      "base": "dark",
+      "bezel": "#000000",
+      "fg": "#f4efe6",
+      "grid": "#2a2722",
+      "muted": "#9a948a",
+      "tile": "#131313"
+    },
+    "values": [
+      [
+        2.35,
+        1.99,
+        1.45,
+        0.5,
+        0.41,
+        0.08
+      ]
+    ],
+    "width": 372
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

@@ -1,0 +1,86 @@
+{
+  "options": {
+    "decimals": 0,
+    "heading": "Worst fall within three years of each shock · %",
+    "height": 380,
+    "labels": [
+      "9/11",
+      "SARS",
+      "Financial crisis",
+      "COVID"
+    ],
+    "rows": [
+      "East Asia & Pac.",
+      "Europe & C. Asia",
+      "North America",
+      "Latin America",
+      "Middle East & N. Africa",
+      "South Asia",
+      "Sub-Saharan Africa",
+      "World"
+    ],
+    "showValues": true,
+    "suffix": "%",
+    "theme": {
+      "base": "dark",
+      "bezel": "#000000",
+      "fg": "#f4efe6",
+      "grid": "#2a2722",
+      "muted": "#9a948a",
+      "tile": "#131313"
+    },
+    "values": [
+      [
+        4,
+        -2,
+        2,
+        -55
+      ],
+      [
+        0,
+        8,
+        1,
+        -67
+      ],
+      [
+        -11,
+        -2,
+        -8,
+        -61
+      ],
+      [
+        -1,
+        -1,
+        11,
+        -60
+      ],
+      [
+        2,
+        5,
+        0,
+        -66
+      ],
+      [
+        -2,
+        10,
+        -4,
+        -59
+      ],
+      [
+        -1,
+        8,
+        0,
+        -63
+      ],
+      [
+        -2,
+        1,
+        0,
+        -60
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "matrix"
+}

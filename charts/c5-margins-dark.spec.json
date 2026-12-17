@@ -1,0 +1,91 @@
+{
+  "options": {
+    "color": [
+      "#7CC4FF",
+      "#FFCD00"
+    ],
+    "decimals": 1,
+    "heading": "Operating margin, 2019 and latest year · %",
+    "height": 640,
+    "horizontal": true,
+    "labels": [
+      "Qatar Airways",
+      "Emirates",
+      "LATAM",
+      "Ryanair",
+      "IAG",
+      "Cathay Pacific",
+      "Singapore Airlines",
+      "Turkish",
+      "Delta",
+      "ANA",
+      "Qantas",
+      "United",
+      "Air France-KLM",
+      "China Southern",
+      "Lufthansa",
+      "American",
+      "Southwest"
+    ],
+    "patterns": [
+      "stripes",
+      "solid"
+    ],
+    "series": [
+      "2019",
+      "Latest year"
+    ],
+    "suffix": "%",
+    "theme": {
+      "base": "dark",
+      "bezel": "#000000",
+      "fg": "#f4efe6",
+      "grid": "#2a2722",
+      "muted": "#9a948a",
+      "tile": "#131313"
+    },
+    "values": [
+      [
+        null,
+        2.7,
+        7.5,
+        13.2,
+        10.2,
+        3.1,
+        null,
+        null,
+        14.1,
+        8,
+        8.2,
+        9.9,
+        4.2,
+        null,
+        5.1,
+        6.7,
+        13.2
+      ],
+      [
+        18.1,
+        17.4,
+        16.4,
+        15.3,
+        15.1,
+        12.1,
+        11.6,
+        9.2,
+        9.2,
+        8.6,
+        8.3,
+        8,
+        6.1,
+        5.3,
+        5.1,
+        2.7,
+        1.5
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

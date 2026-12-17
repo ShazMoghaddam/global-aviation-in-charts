@@ -1,16 +1,23 @@
+<p align="center">
+  <a href="https://shazmoghaddam.github.io/global-aviation-in-charts/">
+    <img src="assets/banner.png" alt="Global Aviation in Charts, set as a black departures board: 4.5 billion passengers in 2019, aviation CO2 up 81% since 1995, 8.4 billion passengers forecast for 2035." width="100%">
+  </a>
+</p>
+
 # Global Aviation in Charts
 
 [![Check](https://github.com/ShazMoghaddam/global-aviation-in-charts/actions/workflows/ci.yml/badge.svg)](https://github.com/ShazMoghaddam/global-aviation-in-charts/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
+[![Report: live](https://img.shields.io/badge/report-live-4D8BFF)](https://shazmoghaddam.github.io/global-aviation-in-charts/)
 
 Thirty years of global aviation, told through open data: how many people fly and where, the world's major airports and airlines, the travel economy around them, the technology that changed flying, and its impact on the climate. Then scenarios to 2035 and 2045, with honest ranges.
 
-> 🚧 **Work in progress.** Stages 1 to 5 of 6 are done: the data, the data audit, the [findings](findings/README.md) for chapters 1 to 9 and the [forecasts](findings/10-scenarios.md). The charts and the report site follow in the last stage.
+**[Read the report →](https://shazmoghaddam.github.io/global-aviation-in-charts/)** Ten chapters, 40+ charts, light and dark themes, and every number checked against the data.
 
-**Contents:** [What it will cover](#what-it-will-cover) · [Findings so far](#findings-so-far) · [Principles](#principles) · [Data](#data) · [Run it](#run-it) · [Layout](#layout)
+**Contents:** [Chapters](#chapters) · [Headline findings](#headline-findings) · [Principles](#principles) · [Data](#data) · [Run it](#run-it) · [Layout](#layout) · [Credits](#credits)
 
-## What it will cover
+## Chapters
 
 1. **Flying for everyone?** Passengers against population and income.
 2. **Where the world flies:** the shift towards Asia, the Gulf and Türkiye.
@@ -25,7 +32,7 @@ Thirty years of global aviation, told through open data: how many people fly and
 
 Every chart will be drawn with [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts), an open-source charting library by the author of this project.
 
-## Findings so far
+## Headline findings
 
 - **[Flying for everyone?](findings/01-flying-for-everyone.md)** Flying per person more than doubled from 1995 to 2019 and grew faster than income. High-income countries had 18% of the world's people and 61% of its air passengers.
 - **[Where the world flies](findings/02-where-the-world-flies.md)** North America's share of passengers fell from 43% to 23%; East Asia & Pacific became the biggest region.
@@ -59,7 +66,6 @@ All open, with no API keys:
 | [Eurostat](https://ec.europa.eu/eurostat/web/transport/database) | Passengers by European country, and passengers and flights at 850+ airports | 1993 |
 | [Our World in Data](https://ourworldindata.org/co2-emissions-from-aviation) (Lee et al., Bergero et al., Global Carbon Project) | World passenger-km, efficiency and aviation CO2 | 1990 (share of CO2 from 1940) |
 | [OECD](https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD.SEEA/DSD_AIR_TRANSPORT@DF_AIR_TRANSPORT/1.1) | Aviation CO2 by country, from flight tracking | 2013 |
-
 | National airport statistics: [Singapore](https://data.gov.sg), [Hong Kong CAD](https://www.cad.gov.hk/english/statistics.html), [Japan MLIT](https://www.mlit.go.jp), [China CAAC](https://www.caac.gov.cn), [UK CAA](https://www.caa.co.uk), [Statistics Canada](https://www150.statcan.gc.ca), [Australia BITRE](https://data.gov.au/data/dataset/airport-traffic-data), [ACSA](https://www.airports.co.za), [PANYNJ](https://www.panynj.gov), [LAWA](https://www.lawa.org) | Passengers at the major hubs | 1984 (Singapore), 2005 (China) |
 | [US BTS T-100](https://data.bts.gov/d/r495-tyji) | Departing passengers at the six US hubs | 2014 |
 | [SEC company facts](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) | Results of US airlines, LATAM, Boeing and travel companies | 2007 |
@@ -76,8 +82,13 @@ python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 python data/fetch.py      # download, tidy and audit the data (a few minutes the first time)
 python findings/build.py  # compute the findings and write the chapters
+python report/build.py    # draw the charts and build the report site in docs/
 pytest
 ```
+
+Open `docs/index.html`, or serve it with `python -m http.server -d docs`. The README banner and social preview are drawn by `python report/images.py` (needs Chrome).
+
+GitHub Pages serves the site from the `docs/` folder on `main`.
 
 ## Layout
 
@@ -86,8 +97,18 @@ aviation/    pipeline code: downloader, sources, official hub readers, SEC reade
 data/        fetch script, source register, audit, processed CSVs, hand-collected tables (data/manual)
 findings/    the chapters, their templates and the tables behind every chart
 models/      every forecasting assumption (assumptions.yaml) and how the models work
-tests/       offline checks on the code, the processed data and the audit
+report/      the site's look (assets), its build script, and the banner and social preview
+charts/      every chart as SVG in both themes, with its data snapshot (.spec.json)
+docs/        the built report site, served by GitHub Pages
+assets/      the README banner
+tests/       offline checks on the code, the data, the audit, the findings and the site
 ```
+
+## Credits
+
+- **Charts:** [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts) by Shaz Moghaddam.
+- **Map:** [World Map](https://github.com/ShazMoghaddam/world-map) by Shaz Moghaddam, embedded in chapter 8.
+- **Type:** Bebas Neue, IBM Plex Sans and IBM Plex Mono, all under the SIL Open Font License, self-hosted with their licences in `report/assets/fonts`.
 
 ## Licence
 

@@ -1,0 +1,73 @@
+{
+  "options": {
+    "color": [
+      "#6E70F0",
+      "#D99A0E",
+      "#EE6431",
+      "#6E70F0",
+      "#EE6431",
+      "#6E70F0",
+      "#2F8FE0",
+      "#2F8FE0",
+      "#EE6431",
+      "#6E70F0",
+      "#EE6431",
+      "#EE6431",
+      "#6E70F0",
+      "#2F8FE0",
+      "#EE6431"
+    ],
+    "decimals": 1,
+    "heading": "Busiest hubs tracked here, latest full year · million passengers",
+    "height": 480,
+    "horizontal": true,
+    "labels": [
+      "Atlanta Hartsfield-Jackson",
+      "Dubai International",
+      "Tokyo Haneda",
+      "Dallas/Fort Worth",
+      "Shanghai Pudong",
+      "Chicago O'Hare",
+      "Istanbul",
+      "London Heathrow",
+      "Guangzhou Baiyun",
+      "Denver",
+      "Bangkok",
+      "Delhi",
+      "Los Angeles",
+      "Paris Charles de Gaulle",
+      "Beijing Capital"
+    ],
+    "showValues": true,
+    "theme": {
+      "base": "light",
+      "bezel": "#000000",
+      "fg": "#141414",
+      "grid": "#e6e0d4",
+      "muted": "#5d5850",
+      "tile": "#fffdf8"
+    },
+    "values": [
+      [
+        106.3,
+        95.2,
+        91.5,
+        85.7,
+        85,
+        84.8,
+        84.5,
+        84.5,
+        83.6,
+        82.4,
+        78.7,
+        78.1,
+        73.7,
+        72,
+        70.7
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

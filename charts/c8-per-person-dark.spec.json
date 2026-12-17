@@ -1,0 +1,58 @@
+{
+  "options": {
+    "color": [
+      "#9FA1FF",
+      "#F675A8",
+      "#5EE6C8",
+      "#FFC857",
+      "#7CC4FF",
+      "#FF8A5B",
+      "#9FA1FF",
+      "#F675A8",
+      "#5EE6C8",
+      "#FFC857"
+    ],
+    "decimals": 2,
+    "heading": "Aviation CO2 per person, 2024 · tonnes",
+    "height": 380,
+    "horizontal": true,
+    "labels": [
+      "Qatar",
+      "UAE",
+      "Singapore",
+      "Hong Kong",
+      "Cyprus",
+      "New Zealand",
+      "Australia",
+      "Bahrain",
+      "United States",
+      "Mauritius"
+    ],
+    "showValues": true,
+    "theme": {
+      "base": "dark",
+      "bezel": "#000000",
+      "fg": "#f4efe6",
+      "grid": "#2a2722",
+      "muted": "#9a948a",
+      "tile": "#131313"
+    },
+    "values": [
+      [
+        4.19,
+        2.42,
+        2.03,
+        1.78,
+        0.78,
+        0.78,
+        0.76,
+        0.67,
+        0.66,
+        0.66
+      ]
+    ],
+    "width": 372
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

@@ -1,0 +1,65 @@
+{
+  "options": {
+    "color": [
+      "#2F8FE0",
+      "#0047BB"
+    ],
+    "decimals": 0,
+    "heading": "Seats filled · %",
+    "height": 360,
+    "horizontal": true,
+    "labels": [
+      "Ryanair",
+      "Air France-KLM",
+      "IAG",
+      "Cathay Pacific",
+      "Qantas",
+      "Lufthansa",
+      "ANA",
+      "Emirates"
+    ],
+    "min": 50,
+    "patterns": [
+      "stripes",
+      "solid"
+    ],
+    "series": [
+      "2019",
+      "Latest year"
+    ],
+    "suffix": "%",
+    "theme": {
+      "base": "light",
+      "bezel": "#000000",
+      "fg": "#141414",
+      "grid": "#e6e0d4",
+      "muted": "#5d5850",
+      "tile": "#fffdf8"
+    },
+    "values": [
+      [
+        96,
+        88,
+        85,
+        82,
+        84,
+        83,
+        75,
+        77
+      ],
+      [
+        94,
+        87,
+        86,
+        85,
+        84,
+        83,
+        82,
+        78
+      ]
+    ],
+    "width": 372
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}
