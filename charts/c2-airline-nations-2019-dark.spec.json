@@ -1,0 +1,58 @@
+{
+  "options": {
+    "color": [
+      "#9FA1FF",
+      "#F675A8",
+      "#5EE6C8",
+      "#FFC857",
+      "#7CC4FF",
+      "#FF8A5B",
+      "#9FA1FF",
+      "#F675A8",
+      "#5EE6C8",
+      "#FFC857"
+    ],
+    "decimals": 0,
+    "heading": "Passengers on each country's airlines, 2019 · millions",
+    "height": 380,
+    "horizontal": true,
+    "labels": [
+      "United States",
+      "China",
+      "Ireland",
+      "India",
+      "United Kingdom",
+      "Japan",
+      "Türkiye",
+      "Germany",
+      "Russia",
+      "Brazil"
+    ],
+    "showValues": true,
+    "theme": {
+      "base": "dark",
+      "bezel": "#000000",
+      "fg": "#f4efe6",
+      "grid": "#2a2722",
+      "muted": "#9a948a",
+      "tile": "#131313"
+    },
+    "values": [
+      [
+        927,
+        660,
+        170,
+        167,
+        142,
+        130,
+        111,
+        110,
+        109,
+        103
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

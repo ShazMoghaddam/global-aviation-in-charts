@@ -1,0 +1,18 @@
+airline,name,model,group,latest_year,latest_margin,margin_2019
+qatar,Qatar Airways,connector,False,2026,0.181493,
+emirates,Emirates,connector,False,2026,0.173648,0.0270359
+latam,LATAM Airlines Group,emerging,True,2025,0.163721,0.0747858
+ryanair,Ryanair Group,low_cost,True,2026,0.152738,0.132097
+iag,International Airlines Group,network,True,2025,0.151266,0.102446
+cathay,Cathay Pacific,connector,False,2025,0.120523,0.0311013
+singapore,Singapore Airlines Group,connector,True,2026,0.115705,
+turkish,Turkish Airlines,connector,False,2025,0.0921162,
+delta,Delta Air Lines,network,False,2025,0.0918818,0.140788
+ana,ANA Holdings,network,True,2026,0.0856311,0.0801721
+qantas,Qantas Group,network,True,2026,0.0827716,0.0820439
+united,United Airlines,network,False,2025,0.0797867,0.0994244
+air_france_klm,Air France-KLM,network,True,2025,0.0607144,0.0419655
+china_southern,China Southern Airlines,emerging,False,2025,0.0525799,
+lufthansa,Lufthansa Group,network,True,2025,0.0512665,0.0509829
+american,American Airlines,network,False,2025,0.0268519,0.0669682
+southwest,Southwest Airlines,low_cost,False,2025,0.0152514,0.131844

@@ -1,0 +1,47 @@
+{
+  "options": {
+    "color": [
+      "#EE6431",
+      "#16A884",
+      "#2F8FE0",
+      "#7E8F1C",
+      "#8E5BD0",
+      "#6E70F0"
+    ],
+    "decimals": 1,
+    "heading": "Passengers, 1995 to 2019 · times as many",
+    "height": 320,
+    "horizontal": true,
+    "labels": [
+      "Asia",
+      "South America",
+      "Europe",
+      "Africa",
+      "Oceania",
+      "North America"
+    ],
+    "showValues": true,
+    "suffix": "×",
+    "theme": {
+      "base": "light",
+      "bezel": "#000000",
+      "fg": "#141414",
+      "grid": "#e6e0d4",
+      "muted": "#5d5850",
+      "tile": "#fffdf8"
+    },
+    "values": [
+      [
+        5.3,
+        4.3,
+        3.3,
+        3.2,
+        2.6,
+        1.8
+      ]
+    ],
+    "width": 372
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

@@ -1,0 +1,53 @@
+{
+  "options": {
+    "color": [
+      "#16A884",
+      "#2F8FE0"
+    ],
+    "decimals": 0,
+    "heading": "World aviation CO2 · million tonnes",
+    "height": 480,
+    "labels": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "series": [
+      "Domestic",
+      "International"
+    ],
+    "stacked": true,
+    "theme": {
+      "base": "light",
+      "bezel": "#000000",
+      "fg": "#141414",
+      "grid": "#e6e0d4",
+      "muted": "#5d5850",
+      "tile": "#fffdf8"
+    },
+    "values": [
+      [
+        333,
+        221,
+        269,
+        278,
+        328,
+        337
+      ],
+      [
+        587,
+        253,
+        274,
+        398,
+        492,
+        549
+      ]
+    ],
+    "width": 372
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

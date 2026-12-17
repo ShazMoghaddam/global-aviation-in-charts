@@ -1,0 +1,52 @@
+{
+  "options": {
+    "color": [
+      "#0047BB",
+      "#16A884",
+      "#8E5BD0"
+    ],
+    "decimals": 0,
+    "heading": "Typical forecast error in the backtest · %",
+    "height": 320,
+    "labels": [
+      "1 year ahead",
+      "5 years ahead",
+      "10 years ahead"
+    ],
+    "series": [
+      "Income model",
+      "Trend model",
+      "Machine learning"
+    ],
+    "showValues": true,
+    "suffix": "%",
+    "theme": {
+      "base": "light",
+      "bezel": "#000000",
+      "fg": "#141414",
+      "grid": "#e6e0d4",
+      "muted": "#5d5850",
+      "tile": "#fffdf8"
+    },
+    "values": [
+      [
+        3,
+        10,
+        22
+      ],
+      [
+        3,
+        6,
+        15
+      ],
+      [
+        6,
+        16,
+        34
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

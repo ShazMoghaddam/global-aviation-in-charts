@@ -1,0 +1,33 @@
+hub,rank,name,region,year,passengers
+ATL,1,Atlanta Hartsfield-Jackson,North America,2025,106302208
+DXB,2,Dubai International,Middle East,2025,95200000
+HND,3,Tokyo Haneda,Asia-Pacific,2025,91542534
+DFW,4,Dallas/Fort Worth,North America,2025,85660127
+PVG,5,Shanghai Pudong,Asia-Pacific,2025,84994548
+ORD,6,Chicago O'Hare,North America,2025,84800000
+IST,7,Istanbul,Europe,2025,84513937
+LHR,8,London Heathrow,Europe,2025,84462273
+CAN,9,Guangzhou Baiyun,Asia-Pacific,2025,83582952
+DEN,10,Denver,North America,2025,82427962
+BKK,11,Bangkok,Asia-Pacific,2023,78679532
+DEL,12,Delhi,Asia-Pacific,2025,78148081
+LAX,13,Los Angeles,North America,2025,73709594
+CDG,14,Paris Charles de Gaulle,Europe,2025,72002540
+PEK,15,Beijing Capital,Asia-Pacific,2025,70742712
+AMS,16,Amsterdam Schiphol,Europe,2025,68770805
+MAD,17,Madrid-Barajas,Europe,2025,68043437
+SIN,18,Singapore Changi,Asia-Pacific,2024,67062706
+KUL,19,Kuala Lumpur,Asia-Pacific,2025,63400000
+FRA,20,Frankfurt,Europe,2025,63100559
+JFK,21,New York JFK,North America,2025,62629455
+HKG,22,Hong Kong,Asia-Pacific,2025,60810724
+BOM,23,Mumbai,Asia-Pacific,2025,55500000
+CGK,24,Jakarta Soekarno-Hatta,Asia-Pacific,2024,54800000
+DOH,25,Doha,Middle East,2025,54300000
+GRU,26,São Paulo Guarulhos,Latin America,2025,47188223
+YYZ,27,Toronto Pearson,North America,2025,45998881
+BOG,28,Bogotá El Dorado,Latin America,2025,45480000
+MEX,29,Mexico City,Latin America,2025,44600000
+SYD,30,Sydney Kingsford Smith,Asia-Pacific,2025,42570668
+CAI,31,Cairo,Africa,2025,30944269
+JNB,32,Johannesburg O.R. Tambo,Africa,2025,19735437

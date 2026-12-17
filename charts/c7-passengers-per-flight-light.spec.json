@@ -1,0 +1,39 @@
+{
+  "options": {
+    "color": [
+      "#0047BB"
+    ],
+    "heading": "Passengers per flight",
+    "height": 360,
+    "icon": "person",
+    "keyLabel": "passengers",
+    "labels": [
+      "1975",
+      "1985",
+      "1995",
+      "2005",
+      "2015",
+      "2023"
+    ],
+    "per": 10,
+    "theme": {
+      "base": "light",
+      "bezel": "#000000",
+      "fg": "#141414",
+      "grid": "#e6e0d4",
+      "muted": "#5d5850",
+      "tile": "#fffdf8"
+    },
+    "values": [
+      47,
+      66,
+      72,
+      81,
+      104,
+      123
+    ],
+    "width": 372
+  },
+  "spec": "bezel-charts/1",
+  "type": "pictogram"
+}

@@ -1,0 +1,48 @@
+{
+  "options": {
+    "color": [
+      "#2F8FE0",
+      "#EE6431"
+    ],
+    "decimals": 1,
+    "heading": "Operating margin · %",
+    "height": 340,
+    "labels": [
+      "2019",
+      "2020",
+      "2024",
+      "2025"
+    ],
+    "series": [
+      "Boeing",
+      "Airbus"
+    ],
+    "showValues": true,
+    "suffix": "%",
+    "theme": {
+      "base": "light",
+      "bezel": "#000000",
+      "fg": "#141414",
+      "grid": "#e6e0d4",
+      "muted": "#5d5850",
+      "tile": "#fffdf8"
+    },
+    "values": [
+      [
+        -2.6,
+        -22,
+        -16.1,
+        4.8
+      ],
+      [
+        1.9,
+        -1,
+        7.7,
+        8.3
+      ]
+    ],
+    "width": 372
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

@@ -1,0 +1,50 @@
+{
+  "options": {
+    "color": [
+      "#F675A8",
+      "#FF8A5B",
+      "#C6D365",
+      "#FFC857",
+      "#5EE6C8",
+      "#7CC4FF",
+      "#9FA1FF"
+    ],
+    "decimals": 1,
+    "heading": "Passengers in 2019 vs 1995 · times as many",
+    "height": 340,
+    "horizontal": true,
+    "labels": [
+      "South Asia",
+      "East Asia & Pac.",
+      "Sub-Saharan Africa",
+      "Middle East & N. Africa",
+      "Latin America",
+      "Europe & C. Asia",
+      "North America"
+    ],
+    "showValues": true,
+    "suffix": "×",
+    "theme": {
+      "base": "dark",
+      "bezel": "#000000",
+      "fg": "#f4efe6",
+      "grid": "#2a2722",
+      "muted": "#9a948a",
+      "tile": "#131313"
+    },
+    "values": [
+      [
+        10.5,
+        4.6,
+        4,
+        3.9,
+        3.7,
+        3.5,
+        1.8
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

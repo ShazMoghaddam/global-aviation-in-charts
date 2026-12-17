@@ -1,0 +1,54 @@
+{
+  "options": {
+    "color": [
+      "#FFCD00",
+      "#7CC4FF"
+    ],
+    "decimals": 1,
+    "heading": "Two ways to count passengers per person, 2019",
+    "height": 360,
+    "horizontal": true,
+    "labels": [
+      "Ireland",
+      "Hungary",
+      "United Kingdom",
+      "Germany",
+      "France",
+      "Estonia"
+    ],
+    "series": [
+      "By airline registration",
+      "By airport"
+    ],
+    "showValues": true,
+    "theme": {
+      "base": "dark",
+      "bezel": "#000000",
+      "fg": "#f4efe6",
+      "grid": "#2a2722",
+      "muted": "#9a948a",
+      "tile": "#131313"
+    },
+    "values": [
+      [
+        34.2,
+        4.1,
+        2.1,
+        1.3,
+        1.1,
+        0
+      ],
+      [
+        7.6,
+        1.7,
+        4.2,
+        2.7,
+        2.5,
+        2.5
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

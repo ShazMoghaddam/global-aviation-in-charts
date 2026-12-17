@@ -1,0 +1,40 @@
+{
+  "options": {
+    "color": [
+      "#2F8FE0",
+      "#16A884",
+      "#D99A0E",
+      "#E2508C"
+    ],
+    "decimals": 2,
+    "heading": "Per person, 2019",
+    "height": 300,
+    "horizontal": true,
+    "labels": [
+      "High income",
+      "Upper middle income",
+      "Lower middle income",
+      "Low income"
+    ],
+    "showValues": true,
+    "theme": {
+      "base": "light",
+      "bezel": "#000000",
+      "fg": "#141414",
+      "grid": "#e6e0d4",
+      "muted": "#5d5850",
+      "tile": "#fffdf8"
+    },
+    "values": [
+      [
+        1.99,
+        0.49,
+        0.09,
+        0.03
+      ]
+    ],
+    "width": 372
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

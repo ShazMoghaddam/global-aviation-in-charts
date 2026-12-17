@@ -1,0 +1,56 @@
+{
+  "options": {
+    "color": [
+      "#D63F7C"
+    ],
+    "decimals": 0,
+    "heading": "Margin in the worst COVID year · %",
+    "height": 460,
+    "horizontal": true,
+    "labels": [
+      "LATAM",
+      "IAG",
+      "Delta",
+      "ANA",
+      "American",
+      "Lufthansa",
+      "Ryanair",
+      "Emirates",
+      "Southwest",
+      "United",
+      "Air France-KLM",
+      "Qantas",
+      "Cathay Pacific"
+    ],
+    "showValues": true,
+    "suffix": "%",
+    "theme": {
+      "base": "light",
+      "bezel": "#000000",
+      "fg": "#141414",
+      "grid": "#e6e0d4",
+      "muted": "#5d5850",
+      "tile": "#fffdf8"
+    },
+    "values": [
+      [
+        -115,
+        -95,
+        -73,
+        -64,
+        -60,
+        -54,
+        -51,
+        -49,
+        -42,
+        -41,
+        -41,
+        -34,
+        -25
+      ]
+    ],
+    "width": 372
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

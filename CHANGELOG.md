@@ -31,6 +31,13 @@ All notable changes to this project are listed here. The format follows [Keep a 
 - Findings for chapters 5 to 8: airline margins and recovery (compared by margin, so no currency conversion; dollars only for size, labelled as converted), tourism and the travel companies, Boeing against Airbus, efficiency, and aviation's CO2 by world, country and person.
 - Forecasts and scenarios (chapter 10): an income model for each region, checked against a trend model and a machine-learning model on a backtest from 2004 to 2019; a central forecast to 2035 with 80% and 95% ranges, low, central and high scenarios to 2045, and CO2 under three efficiency paces. Every assumption is in `models/assumptions.yaml`, and `models/README.md` explains the methods.
 - scikit-learn added as a dependency (for the machine-learning cross-check).
+- The report site (`python report/build.py`, served from `docs/` by GitHub Pages) in the "Departures" style: a departures-board home page with split-flap headline numbers, and one page per chapter built from the findings, so the site and the findings can never disagree.
+  - 40+ Bezel Charts in dark and light themes, with each region, airline and model keeping its colour throughout; every chart has alt text and a data snapshot in `charts/`. Needs Bezel Charts 1.18.1 for the board panel themes and for horizontal bars that drop below zero.
+  - The World Map embedded in chapter 8, shaded by aviation CO2 per person.
+  - Self-hosted fonts (Bebas Neue, IBM Plex Sans and IBM Plex Mono), a light and dark switch, and the two-tone diagonal footer in this project's blue.
+  - Tests that the site is up to date, complete, accessible and loads nothing from other websites except the map.
+- README banner and social preview drawn from the headline numbers (`python report/images.py`).
+- Python-Markdown added as a dependency (for the chapter pages).
 
 ### Fixed
 - The download cache gives pages whose address ends in "/" their own file, so a page and the pages beneath it no longer clash.

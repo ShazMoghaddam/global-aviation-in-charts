@@ -17,7 +17,9 @@ def test_findings_are_up_to_date():
 
 def test_no_file_in_findings_is_left_over():
     expected = set(report.outputs())
-    on_disk = {p for p in report.FINDINGS.rglob("*") if p.is_file()}
+    on_disk = {
+        p for p in report.FINDINGS.rglob("*") if p.is_file() and "__pycache__" not in p.parts
+    }
     extra = (
         {p for p in on_disk if p.parent != report.TEMPLATES}
         - expected
@@ -62,11 +64,11 @@ def test_continents_follow_un_regions():
 
 
 def test_readme_summary_numbers_come_from_the_chapters():
-    """Every number in the README's 'Findings so far' must appear in the chapter it links to."""
+    """Every number in the README's 'Headline findings' must appear in the chapter it links to."""
     import re
 
     readme = (report.ROOT / "README.md").read_text(encoding="utf-8")
-    section = readme.split("## Findings so far", 1)[1].split("\n## ", 1)[0]
+    section = readme.split("## Headline findings", 1)[1].split("\n## ", 1)[0]
     problems = []
     for line in section.splitlines():
         link = re.search(r"\]\((findings/[^)]+\.md)\)", line)

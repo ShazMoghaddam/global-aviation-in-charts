@@ -1,0 +1,153 @@
+iso3,country,tonnes_per_person
+QAT,Qatar,4.18526
+ARE,United Arab Emirates,2.42082
+SGP,Singapore,2.03206
+HKG,Hong Kong,1.78064
+CYP,Cyprus,0.783305
+NZL,New Zealand,0.780104
+AUS,Australia,0.763181
+BHR,Bahrain,0.67498
+USA,United States,0.659894
+MUS,Mauritius,0.656805
+CHE,Switzerland,0.594241
+IRL,Ireland,0.585365
+NLD,Netherlands,0.570154
+PRT,Portugal,0.537564
+NOR,Norway,0.499194
+GBR,United Kingdom,0.489083
+CAN,Canada,0.479162
+GRC,Greece,0.474014
+PAN,Panama,0.470804
+ESP,Spain,0.458497
+DNK,Denmark,0.452633
+KWT,Kuwait,0.353813
+FIN,Finland,0.346204
+BEL,Belgium,0.331554
+KOR,Korea,0.31773
+FRA,France,0.306995
+SAU,Saudi Arabia,0.302055
+DEU,Germany,0.294728
+AUT,Austria,0.294523
+ITA,Italy,0.251338
+OMN,Oman,0.244499
+JAM,Jamaica,0.235446
+JPN,Japan,0.235194
+LVA,Latvia,0.220713
+SWE,Sweden,0.214209
+ALB,Albania,0.211946
+MYS,Malaysia,0.20569
+TUR,Türkiye,0.20468
+CRI,Costa Rica,0.196522
+HRV,Croatia,0.193062
+DOM,Dominican Republic,0.182986
+CHL,Chile,0.178562
+THA,Thailand,0.174267
+ISR,Israel,0.173926
+TTO,Trinidad and Tobago,0.172066
+GEO,Georgia,0.144859
+EST,Estonia,0.143233
+LTU,Lithuania,0.129497
+HUN,Hungary,0.125582
+ARM,Armenia,0.122558
+KAZ,Kazakhstan,0.113185
+CZE,Czechia,0.109307
+MEX,Mexico,0.107969
+BGR,Bulgaria,0.105548
+RUS,Russia,0.102489
+POL,Poland,0.0987659
+SLV,El Salvador,0.0962161
+URY,Uruguay,0.0934908
+ARG,Argentina,0.0907979
+AZE,Azerbaijan,0.0892952
+COL,Colombia,0.0869713
+MKD,North Macedonia,0.0869635
+SRB,Serbia,0.0852818
+MDA,Moldova,0.0802536
+PER,Peru,0.0792204
+ROU,Romania,0.078521
+CHN,China,0.0777674
+JOR,Jordan,0.0753094
+BRA,Brazil,0.075272
+ZAF,South Africa,0.0752315
+VNM,Viet Nam,0.074752
+MAR,Morocco,0.0694543
+CUB,Cuba,0.0678223
+TUN,Tunisia,0.0673146
+KGZ,Kyrgyz Republic,0.0608193
+ECU,Ecuador,0.0602292
+NAM,Namibia,0.0543492
+LKA,Sri Lanka,0.0539961
+MNG,Mongolia,0.0536687
+PHL,Philippines,0.0531364
+SVN,Slovenia,0.0442482
+BIH,Bosnia and Herzegovina,0.0438366
+GAB,Gabon,0.0403717
+IDN,Indonesia,0.0374502
+UZB,Uzbekistan,0.0369969
+EGY,"Egypt, Arab Rep.",0.0367856
+BOL,Bolivia,0.0331908
+SVK,Slovak Republic,0.0313916
+KEN,Kenya,0.030054
+LBY,Libya,0.0283711
+DJI,Djibouti,0.0265794
+TJK,Tajikistan,0.0257447
+PRY,Paraguay,0.0242658
+DZA,Algeria,0.0235775
+TGO,Togo,0.0228064
+SEN,Senegal,0.0223456
+LAO,Lao PDR,0.0220906
+HND,Honduras,0.0218017
+GTM,Guatemala,0.021764
+TKM,Turkmenistan,0.0212874
+KHM,Cambodia,0.0205681
+BLR,Belarus,0.0194722
+ETH,Ethiopia,0.0188343
+NPL,Nepal,0.0186492
+BWA,Botswana,0.0180134
+IND,India,0.0174774
+GHA,Ghana,0.0164336
+NIC,Nicaragua,0.0160886
+MRT,Mauritania,0.0152105
+GMB,"Gambia, The",0.0150857
+GNQ,Equatorial Guinea,0.0138777
+COG,Congo,0.013674
+TLS,Timor-Leste,0.0126521
+VEN,"Venezuela, RB",0.0125528
+RWA,Rwanda,0.0125069
+AGO,Angola,0.0110304
+ZWE,Zimbabwe,0.0107129
+ZMB,Zambia,0.0106182
+PNG,Papua New Guinea,0.00975704
+BGD,Bangladesh,0.009413
+IRQ,Iraq,0.00900906
+ERI,Eritrea,0.00898877
+PAK,Pakistan,0.00832727
+IRN,"Iran, Islamic Rep.",0.00758823
+BEN,Benin,0.00744612
+TZA,Tanzania,0.0074385
+CMR,Cameroon,0.00689616
+GNB,Guinea-Bissau,0.00676022
+LBR,Liberia,0.00628555
+MLI,Mali,0.00612217
+UGA,Uganda,0.00601124
+MOZ,Mozambique,0.00516799
+GIN,Guinea,0.00505232
+MDG,Madagascar,0.00491751
+NGA,Nigeria,0.00486972
+BFA,Burkina Faso,0.00445755
+SOM,"Somalia, Fed. Rep.",0.00346024
+AFG,Afghanistan,0.00344013
+HTI,Haiti,0.00341933
+MMR,Myanmar,0.00332812
+CIV,Cote d'Ivoire,0.00228539
+MWI,Malawi,0.00221407
+COD,"Congo, Dem. Rep.",0.00188877
+CAF,Central African Republic,0.00183609
+NER,Niger,0.0016831
+TCD,Chad,0.00122856
+SDN,Sudan,0.00114222
+SYR,Syrian Arab Republic,0.000956649
+BDI,Burundi,0.000898881
+YEM,Yemen,0.000799653
+PRK,"Korea, Dem. People's Rep.",4.55153e-05
+UKR,Ukraine,4.99794e-08

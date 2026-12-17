@@ -36,7 +36,7 @@ How much does the world fly, and who does the flying? This chapter compares pass
 
 ## 1.3 Rich countries still do most of the flying
 
-**What the data shows.** In 2019, airlines from high-income countries carried 2.0 passengers per person, against 0.49 in upper-middle-income countries, 0.09 in lower-middle-income countries and 0.03 in low-income countries. High-income countries had 18% of the world's people and 61% of its air passengers. The gap is closing: flying per person grew 5.4 times in upper-middle-income countries from 1995 to 2019, against 2.1 times in high-income countries and 3.3 times in lower-middle-income countries.
+**What the data shows.** In 2019, airlines from high-income countries carried 1.99 passengers per person, against 0.49 in upper-middle-income countries, 0.09 in lower-middle-income countries and 0.03 in low-income countries. High-income countries had 18% of the world's people and 61% of its air passengers. The gap is closing: flying per person grew 5.4 times in upper-middle-income countries from 1995 to 2019, against 2.1 times in high-income countries and 3.3 times in lower-middle-income countries.
 
 **What it doesn't tell us.** The groups use today's World Bank classification for every year, so countries that got richer (like China) count as upper-middle income throughout. Airline registration also flatters some rich countries (the box at the end).
 

@@ -18,8 +18,9 @@ dependencies = [
   "openpyxl>=3.1",
   "xlrd>=2.0",
   "pdfplumber>=0.11",
-  "bezel-charts==1.17.0",
+  "bezel-charts==1.18.1",
   "scikit-learn>=1.5",
+  "markdown>=3.6",
 ]
 
 [project.optional-dependencies]
@@ -46,3 +47,5 @@ select = ["E", "F", "I", "UP", "B"]
 [tool.ruff.lint.per-file-ignores]
 # Inline JSON-stat fixtures read better unwrapped.
 "tests/test_eurostat.py" = ["E501"]
+# The banner and social preview are an HTML and CSS template; CSS rules read better unwrapped.
+"report/images.py" = ["E501"]

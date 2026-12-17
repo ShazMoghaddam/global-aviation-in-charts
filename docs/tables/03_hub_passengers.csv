@@ -1,0 +1,452 @@
+hub,name,region,kind,year,passengers,complete
+AMS,Amsterdam Schiphol,Europe,airport,2001,39309441,True
+AMS,Amsterdam Schiphol,Europe,airport,2002,40587562,True
+AMS,Amsterdam Schiphol,Europe,airport,2003,39807306,True
+AMS,Amsterdam Schiphol,Europe,airport,2004,42424660,True
+AMS,Amsterdam Schiphol,Europe,airport,2005,44076595,True
+AMS,Amsterdam Schiphol,Europe,airport,2006,45997955,True
+AMS,Amsterdam Schiphol,Europe,airport,2007,47756988,True
+AMS,Amsterdam Schiphol,Europe,airport,2008,47404171,True
+AMS,Amsterdam Schiphol,Europe,airport,2009,43531964,True
+AMS,Amsterdam Schiphol,Europe,airport,2010,45146033,True
+AMS,Amsterdam Schiphol,Europe,airport,2011,49690392,True
+AMS,Amsterdam Schiphol,Europe,airport,2012,50988293,True
+AMS,Amsterdam Schiphol,Europe,airport,2013,52543412,True
+AMS,Amsterdam Schiphol,Europe,airport,2014,54957122,True
+AMS,Amsterdam Schiphol,Europe,airport,2015,58167815,True
+AMS,Amsterdam Schiphol,Europe,airport,2016,63549632,True
+AMS,Amsterdam Schiphol,Europe,airport,2017,68421666,True
+AMS,Amsterdam Schiphol,Europe,airport,2018,70979498,True
+AMS,Amsterdam Schiphol,Europe,airport,2019,71689636,True
+AMS,Amsterdam Schiphol,Europe,airport,2020,20884510,True
+AMS,Amsterdam Schiphol,Europe,airport,2021,25490810,True
+AMS,Amsterdam Schiphol,Europe,airport,2022,52470880,True
+AMS,Amsterdam Schiphol,Europe,airport,2023,61887628,True
+AMS,Amsterdam Schiphol,Europe,airport,2024,66824331,True
+AMS,Amsterdam Schiphol,Europe,airport,2025,68770805,True
+ATL,Atlanta Hartsfield-Jackson,North America,airport,2019,110531300,True
+ATL,Atlanta Hartsfield-Jackson,North America,airport,2020,42918685,True
+ATL,Atlanta Hartsfield-Jackson,North America,airport,2022,93700000,True
+ATL,Atlanta Hartsfield-Jackson,North America,airport,2024,108067766,True
+ATL,Atlanta Hartsfield-Jackson,North America,airport,2025,106302208,True
+BKK,Bangkok,Asia-Pacific,city_system,2023,78679532,True
+BOG,Bogotá El Dorado,Latin America,airport,2006,11800000,True
+BOG,Bogotá El Dorado,Latin America,airport,2024,45802360,True
+BOG,Bogotá El Dorado,Latin America,airport,2025,45480000,True
+BOM,Mumbai,Asia-Pacific,airport,2024,54800000,True
+BOM,Mumbai,Asia-Pacific,airport,2025,55500000,True
+CAI,Cairo,Africa,airport,2023,26463000,True
+CAI,Cairo,Africa,airport,2024,28974544,True
+CAI,Cairo,Africa,airport,2025,30944269,True
+CAN,Guangzhou Baiyun,Asia-Pacific,replacement,2005,23558274,True
+CAN,Guangzhou Baiyun,Asia-Pacific,replacement,2006,26222037,True
+CAN,Guangzhou Baiyun,Asia-Pacific,replacement,2007,30958467,True
+CAN,Guangzhou Baiyun,Asia-Pacific,replacement,2008,33435472,True
+CAN,Guangzhou Baiyun,Asia-Pacific,replacement,2009,37048712,True
+CAN,Guangzhou Baiyun,Asia-Pacific,replacement,2010,40975673,True
+CAN,Guangzhou Baiyun,Asia-Pacific,replacement,2011,45040340,True
+CAN,Guangzhou Baiyun,Asia-Pacific,replacement,2012,48309410,True
+CAN,Guangzhou Baiyun,Asia-Pacific,replacement,2013,52450262,True
+CAN,Guangzhou Baiyun,Asia-Pacific,replacement,2014,54780346,True
+CAN,Guangzhou Baiyun,Asia-Pacific,replacement,2015,55201915,True
+CAN,Guangzhou Baiyun,Asia-Pacific,replacement,2016,59732147,True
+CAN,Guangzhou Baiyun,Asia-Pacific,replacement,2017,65806977,True
+CAN,Guangzhou Baiyun,Asia-Pacific,replacement,2018,69720403,True
+CAN,Guangzhou Baiyun,Asia-Pacific,replacement,2019,73378475,True
+CAN,Guangzhou Baiyun,Asia-Pacific,replacement,2020,43760427,True
+CAN,Guangzhou Baiyun,Asia-Pacific,replacement,2021,40249679,True
+CAN,Guangzhou Baiyun,Asia-Pacific,replacement,2022,26104989,True
+CAN,Guangzhou Baiyun,Asia-Pacific,replacement,2023,63167751,True
+CAN,Guangzhou Baiyun,Asia-Pacific,replacement,2024,76364767,True
+CAN,Guangzhou Baiyun,Asia-Pacific,replacement,2025,83582952,True
+CDG,Paris Charles de Gaulle,Europe,airport,2001,47917843,True
+CDG,Paris Charles de Gaulle,Europe,airport,2002,48257964,True
+CDG,Paris Charles de Gaulle,Europe,airport,2003,48008164,True
+CDG,Paris Charles de Gaulle,Europe,airport,2004,50951316,True
+CDG,Paris Charles de Gaulle,Europe,airport,2005,53381116,True
+CDG,Paris Charles de Gaulle,Europe,airport,2006,56448699,True
+CDG,Paris Charles de Gaulle,Europe,airport,2007,59549883,True
+CDG,Paris Charles de Gaulle,Europe,airport,2008,60495597,True
+CDG,Paris Charles de Gaulle,Europe,airport,2009,57688772,True
+CDG,Paris Charles de Gaulle,Europe,airport,2010,57932285,True
+CDG,Paris Charles de Gaulle,Europe,airport,2011,60713648,True
+CDG,Paris Charles de Gaulle,Europe,airport,2012,61377229,True
+CDG,Paris Charles de Gaulle,Europe,airport,2013,61889855,True
+CDG,Paris Charles de Gaulle,Europe,airport,2014,63648567,True
+CDG,Paris Charles de Gaulle,Europe,airport,2015,65674223,True
+CDG,Paris Charles de Gaulle,Europe,airport,2016,65859946,True
+CDG,Paris Charles de Gaulle,Europe,airport,2017,69418254,True
+CDG,Paris Charles de Gaulle,Europe,airport,2018,72196444,True
+CDG,Paris Charles de Gaulle,Europe,airport,2019,76136816,True
+CDG,Paris Charles de Gaulle,Europe,airport,2020,22242299,True
+CDG,Paris Charles de Gaulle,Europe,airport,2021,26187008,True
+CDG,Paris Charles de Gaulle,Europe,airport,2022,57461426,True
+CDG,Paris Charles de Gaulle,Europe,airport,2023,67389708,True
+CDG,Paris Charles de Gaulle,Europe,airport,2024,70257116,True
+CDG,Paris Charles de Gaulle,Europe,airport,2025,72002540,True
+CGK,Jakarta Soekarno-Hatta,Asia-Pacific,airport,2024,54800000,True
+DEL,Delhi,Asia-Pacific,airport,2019,68500000,True
+DEL,Delhi,Asia-Pacific,airport,2024,77800000,True
+DEL,Delhi,Asia-Pacific,airport,2025,78148081,True
+DEN,Denver,North America,replacement,2018,64494613,True
+DEN,Denver,North America,replacement,2019,69015703,True
+DEN,Denver,North America,replacement,2023,77837917,True
+DEN,Denver,North America,replacement,2024,82358744,True
+DEN,Denver,North America,replacement,2025,82427962,True
+DFW,Dallas/Fort Worth,North America,airport,2019,75066956,True
+DFW,Dallas/Fort Worth,North America,airport,2024,87817864,True
+DFW,Dallas/Fort Worth,North America,airport,2025,85660127,True
+DOH,Doha,Middle East,replacement,2019,38786422,True
+DOH,Doha,Middle East,replacement,2024,52700000,True
+DOH,Doha,Middle East,replacement,2025,54300000,True
+DXB,Dubai International,Middle East,airport,2003,18060000,True
+DXB,Dubai International,Middle East,airport,2016,83600000,True
+DXB,Dubai International,Middle East,airport,2017,88200000,True
+DXB,Dubai International,Middle East,airport,2019,86400000,True
+DXB,Dubai International,Middle East,airport,2020,25900000,True
+DXB,Dubai International,Middle East,airport,2021,29100000,True
+DXB,Dubai International,Middle East,airport,2023,87000000,True
+DXB,Dubai International,Middle East,airport,2024,92300000,True
+DXB,Dubai International,Middle East,airport,2025,95200000,True
+FRA,Frankfurt,Europe,airport,2001,48195664,True
+FRA,Frankfurt,Europe,airport,2002,48078824,True
+FRA,Frankfurt,Europe,airport,2003,48023283,True
+FRA,Frankfurt,Europe,airport,2004,50700406,True
+FRA,Frankfurt,Europe,airport,2005,51789379,True
+FRA,Frankfurt,Europe,airport,2006,52402685,True
+FRA,Frankfurt,Europe,airport,2007,53853748,True
+FRA,Frankfurt,Europe,airport,2008,53188606,True
+FRA,Frankfurt,Europe,airport,2009,50573040,True
+FRA,Frankfurt,Europe,airport,2010,52645925,True
+FRA,Frankfurt,Europe,airport,2011,56274598,True
+FRA,Frankfurt,Europe,airport,2012,57256650,True
+FRA,Frankfurt,Europe,airport,2013,57877725,True
+FRA,Frankfurt,Europe,airport,2014,59414039,True
+FRA,Frankfurt,Europe,airport,2015,60889154,True
+FRA,Frankfurt,Europe,airport,2016,60668733,True
+FRA,Frankfurt,Europe,airport,2017,64390215,True
+FRA,Frankfurt,Europe,airport,2018,69385941,True
+FRA,Frankfurt,Europe,airport,2019,70435867,True
+FRA,Frankfurt,Europe,airport,2020,18738019,True
+FRA,Frankfurt,Europe,airport,2021,24765459,True
+FRA,Frankfurt,Europe,airport,2022,48792319,True
+FRA,Frankfurt,Europe,airport,2023,59260479,True
+FRA,Frankfurt,Europe,airport,2024,61475563,True
+FRA,Frankfurt,Europe,airport,2025,63100559,True
+GRU,São Paulo Guarulhos,Latin America,airport,2018,42200000,True
+GRU,São Paulo Guarulhos,Latin America,airport,2019,43002119,True
+GRU,São Paulo Guarulhos,Latin America,airport,2024,43600000,True
+GRU,São Paulo Guarulhos,Latin America,airport,2025,47188223,True
+HKG,Hong Kong,Asia-Pacific,replacement,1998,27208792,True
+HKG,Hong Kong,Asia-Pacific,replacement,1999,29062570,True
+HKG,Hong Kong,Asia-Pacific,replacement,2000,32130712,True
+HKG,Hong Kong,Asia-Pacific,replacement,2001,32026944,True
+HKG,Hong Kong,Asia-Pacific,replacement,2002,33451572,True
+HKG,Hong Kong,Asia-Pacific,replacement,2003,26752294,True
+HKG,Hong Kong,Asia-Pacific,replacement,2004,36286642,True
+HKG,Hong Kong,Asia-Pacific,replacement,2005,39799595,True
+HKG,Hong Kong,Asia-Pacific,replacement,2006,43273670,True
+HKG,Hong Kong,Asia-Pacific,replacement,2007,46296563,True
+HKG,Hong Kong,Asia-Pacific,replacement,2008,47138492,True
+HKG,Hong Kong,Asia-Pacific,replacement,2009,44995787,True
+HKG,Hong Kong,Asia-Pacific,replacement,2010,49775152,True
+HKG,Hong Kong,Asia-Pacific,replacement,2011,52752718,True
+HKG,Hong Kong,Asia-Pacific,replacement,2012,55655683,True
+HKG,Hong Kong,Asia-Pacific,replacement,2013,59273527,True
+HKG,Hong Kong,Asia-Pacific,replacement,2014,62901024,True
+HKG,Hong Kong,Asia-Pacific,replacement,2015,68071282,True
+HKG,Hong Kong,Asia-Pacific,replacement,2016,70098216,True
+HKG,Hong Kong,Asia-Pacific,replacement,2017,72462236,True
+HKG,Hong Kong,Asia-Pacific,replacement,2018,74359829,True
+HKG,Hong Kong,Asia-Pacific,replacement,2019,71287552,True
+HKG,Hong Kong,Asia-Pacific,replacement,2020,8814224,True
+HKG,Hong Kong,Asia-Pacific,replacement,2021,1344877,True
+HKG,Hong Kong,Asia-Pacific,replacement,2022,5639014,True
+HKG,Hong Kong,Asia-Pacific,replacement,2023,39389462,True
+HKG,Hong Kong,Asia-Pacific,replacement,2024,52917362,True
+HKG,Hong Kong,Asia-Pacific,replacement,2025,60810724,True
+HND,Tokyo Haneda,Asia-Pacific,airport,2007,66823414,True
+HND,Tokyo Haneda,Asia-Pacific,airport,2008,66707213,True
+HND,Tokyo Haneda,Asia-Pacific,airport,2009,61934302,True
+HND,Tokyo Haneda,Asia-Pacific,airport,2010,64211074,True
+HND,Tokyo Haneda,Asia-Pacific,airport,2011,62796249,True
+HND,Tokyo Haneda,Asia-Pacific,airport,2012,67211617,True
+HND,Tokyo Haneda,Asia-Pacific,airport,2013,68764743,True
+HND,Tokyo Haneda,Asia-Pacific,airport,2014,73141583,True
+HND,Tokyo Haneda,Asia-Pacific,airport,2015,75741306,True
+HND,Tokyo Haneda,Asia-Pacific,airport,2016,79232438,True
+HND,Tokyo Haneda,Asia-Pacific,airport,2017,83565476,True
+HND,Tokyo Haneda,Asia-Pacific,airport,2018,85435001,True
+HND,Tokyo Haneda,Asia-Pacific,airport,2019,87406105,True
+HND,Tokyo Haneda,Asia-Pacific,airport,2020,32101879,True
+HND,Tokyo Haneda,Asia-Pacific,airport,2021,26557863,True
+HND,Tokyo Haneda,Asia-Pacific,airport,2022,50427921,True
+HND,Tokyo Haneda,Asia-Pacific,airport,2023,78398596,True
+HND,Tokyo Haneda,Asia-Pacific,airport,2024,85677908,True
+HND,Tokyo Haneda,Asia-Pacific,airport,2025,91542534,True
+ICN,Seoul,Asia-Pacific,city_system,2019,71169722,False
+ICN,Seoul,Asia-Pacific,city_system,2025,74071475,False
+IST,Istanbul,Europe,replacement,2019,52200000,False
+IST,Istanbul,Europe,replacement,2021,37181907,True
+IST,Istanbul,Europe,replacement,2022,64518073,True
+IST,Istanbul,Europe,replacement,2023,76011907,True
+IST,Istanbul,Europe,replacement,2024,80430740,True
+IST,Istanbul,Europe,replacement,2025,84513937,True
+JFK,New York JFK,North America,airport,2002,29938188,True
+JFK,New York JFK,North America,airport,2003,31736491,True
+JFK,New York JFK,North America,airport,2004,37574491,True
+JFK,New York JFK,North America,airport,2005,40891911,True
+JFK,New York JFK,North America,airport,2006,42628882,True
+JFK,New York JFK,North America,airport,2007,47717816,True
+JFK,New York JFK,North America,airport,2008,47803116,True
+JFK,New York JFK,North America,airport,2009,45877942,True
+JFK,New York JFK,North America,airport,2010,46515060,True
+JFK,New York JFK,North America,airport,2011,47643477,True
+JFK,New York JFK,North America,airport,2012,49273824,True
+JFK,New York JFK,North America,airport,2013,50451822,True
+JFK,New York JFK,North America,airport,2014,53220426,True
+JFK,New York JFK,North America,airport,2015,56884730,True
+JFK,New York JFK,North America,airport,2016,59103472,True
+JFK,New York JFK,North America,airport,2017,59488982,True
+JFK,New York JFK,North America,airport,2018,61636235,True
+JFK,New York JFK,North America,airport,2019,62571463,True
+JFK,New York JFK,North America,airport,2020,16630642,True
+JFK,New York JFK,North America,airport,2021,30757513,True
+JFK,New York JFK,North America,airport,2022,55079181,True
+JFK,New York JFK,North America,airport,2023,62076692,True
+JFK,New York JFK,North America,airport,2024,63265984,True
+JFK,New York JFK,North America,airport,2025,62629455,True
+JNB,Johannesburg O.R. Tambo,Africa,airport,2013,18792857,True
+JNB,Johannesburg O.R. Tambo,Africa,airport,2014,19031907,True
+JNB,Johannesburg O.R. Tambo,Africa,airport,2015,19968413,True
+JNB,Johannesburg O.R. Tambo,Africa,airport,2016,20721148,True
+JNB,Johannesburg O.R. Tambo,Africa,airport,2017,21180060,True
+JNB,Johannesburg O.R. Tambo,Africa,airport,2018,21208222,True
+JNB,Johannesburg O.R. Tambo,Africa,airport,2019,21665403,True
+JNB,Johannesburg O.R. Tambo,Africa,airport,2020,6839670,True
+JNB,Johannesburg O.R. Tambo,Africa,airport,2021,8201500,True
+JNB,Johannesburg O.R. Tambo,Africa,airport,2022,14721965,True
+JNB,Johannesburg O.R. Tambo,Africa,airport,2023,17428530,True
+JNB,Johannesburg O.R. Tambo,Africa,airport,2024,18371492,True
+JNB,Johannesburg O.R. Tambo,Africa,airport,2025,19735437,True
+KUL,Kuala Lumpur,Asia-Pacific,replacement,2019,62300000,True
+KUL,Kuala Lumpur,Asia-Pacific,replacement,2024,57100000,True
+KUL,Kuala Lumpur,Asia-Pacific,replacement,2025,63400000,True
+LAX,Los Angeles,North America,airport,2008,59820750,True
+LAX,Los Angeles,North America,airport,2009,56520843,True
+LAX,Los Angeles,North America,airport,2010,59070127,True
+LAX,Los Angeles,North America,airport,2011,61862052,True
+LAX,Los Angeles,North America,airport,2012,63688121,True
+LAX,Los Angeles,North America,airport,2013,66665726,True
+LAX,Los Angeles,North America,airport,2014,70663519,True
+LAX,Los Angeles,North America,airport,2015,74956305,True
+LAX,Los Angeles,North America,airport,2016,80921651,True
+LAX,Los Angeles,North America,airport,2017,84558776,True
+LAX,Los Angeles,North America,airport,2018,87533177,True
+LAX,Los Angeles,North America,airport,2019,88068013,True
+LAX,Los Angeles,North America,airport,2020,28779527,True
+LAX,Los Angeles,North America,airport,2021,48009241,True
+LAX,Los Angeles,North America,airport,2022,65924298,True
+LAX,Los Angeles,North America,airport,2023,75056210,True
+LAX,Los Angeles,North America,airport,2024,76585861,True
+LAX,Los Angeles,North America,airport,2025,73709594,True
+LHR,London Heathrow,Europe,airport,2001,60447401,True
+LHR,London Heathrow,Europe,airport,2002,63041754,True
+LHR,London Heathrow,Europe,airport,2003,63208331,True
+LHR,London Heathrow,Europe,airport,2004,67110028,True
+LHR,London Heathrow,Europe,airport,2005,67683727,True
+LHR,London Heathrow,Europe,airport,2006,67339120,True
+LHR,London Heathrow,Europe,airport,2007,67852320,True
+LHR,London Heathrow,Europe,airport,2008,66906954,True
+LHR,London Heathrow,Europe,airport,2009,65904389,True
+LHR,London Heathrow,Europe,airport,2010,65741996,True
+LHR,London Heathrow,Europe,airport,2011,69388105,True
+LHR,London Heathrow,Europe,airport,2012,69983473,True
+LHR,London Heathrow,Europe,airport,2013,72331500,True
+LHR,London Heathrow,Europe,airport,2014,73371096,True
+LHR,London Heathrow,Europe,airport,2015,74953981,True
+LHR,London Heathrow,Europe,airport,2016,75671863,True
+LHR,London Heathrow,Europe,airport,2017,77987524,True
+LHR,London Heathrow,Europe,airport,2018,80100311,True
+LHR,London Heathrow,Europe,airport,2019,80886589,True
+LHR,London Heathrow,Europe,airport,2020,22109550,True
+LHR,London Heathrow,Europe,airport,2021,19392178,True
+LHR,London Heathrow,Europe,airport,2022,61596618,True
+LHR,London Heathrow,Europe,airport,2023,79149042,True
+LHR,London Heathrow,Europe,airport,2024,83857297,True
+LHR,London Heathrow,Europe,airport,2025,84462273,True
+MAD,Madrid-Barajas,Europe,airport,2001,33863722,True
+MAD,Madrid-Barajas,Europe,airport,2002,33696101,True
+MAD,Madrid-Barajas,Europe,airport,2003,35369823,True
+MAD,Madrid-Barajas,Europe,airport,2004,38154970,True
+MAD,Madrid-Barajas,Europe,airport,2005,41724707,True
+MAD,Madrid-Barajas,Europe,airport,2006,45063806,True
+MAD,Madrid-Barajas,Europe,airport,2007,51208323,True
+MAD,Madrid-Barajas,Europe,airport,2008,50365596,True
+MAD,Madrid-Barajas,Europe,airport,2009,47943507,True
+MAD,Madrid-Barajas,Europe,airport,2010,49797422,True
+MAD,Madrid-Barajas,Europe,airport,2011,49531672,True
+MAD,Madrid-Barajas,Europe,airport,2012,45124079,True
+MAD,Madrid-Barajas,Europe,airport,2013,39661394,True
+MAD,Madrid-Barajas,Europe,airport,2014,41540612,True
+MAD,Madrid-Barajas,Europe,airport,2015,46296727,True
+MAD,Madrid-Barajas,Europe,airport,2016,49177700,True
+MAD,Madrid-Barajas,Europe,airport,2017,52022815,True
+MAD,Madrid-Barajas,Europe,airport,2018,57799266,True
+MAD,Madrid-Barajas,Europe,airport,2019,59747242,True
+MAD,Madrid-Barajas,Europe,airport,2020,16494572,True
+MAD,Madrid-Barajas,Europe,airport,2021,23995716,True
+MAD,Madrid-Barajas,Europe,airport,2022,50559806,True
+MAD,Madrid-Barajas,Europe,airport,2023,60140033,True
+MAD,Madrid-Barajas,Europe,airport,2024,66095218,True
+MAD,Madrid-Barajas,Europe,airport,2025,68043437,True
+MEX,Mexico City,Latin America,airport,2019,50300000,True
+MEX,Mexico City,Latin America,airport,2022,46250000,True
+MEX,Mexico City,Latin America,airport,2024,45359485,True
+MEX,Mexico City,Latin America,airport,2025,44600000,True
+ORD,Chicago O'Hare,North America,airport,2019,84649115,True
+ORD,Chicago O'Hare,North America,airport,2023,73900000,True
+ORD,Chicago O'Hare,North America,airport,2024,80043050,True
+ORD,Chicago O'Hare,North America,airport,2025,84800000,True
+PEK,Beijing Capital,Asia-Pacific,airport,2005,41004008,True
+PEK,Beijing Capital,Asia-Pacific,airport,2006,48748298,True
+PEK,Beijing Capital,Asia-Pacific,airport,2007,53611747,True
+PEK,Beijing Capital,Asia-Pacific,airport,2008,55938136,True
+PEK,Beijing Capital,Asia-Pacific,airport,2009,65375095,True
+PEK,Beijing Capital,Asia-Pacific,airport,2010,73948114,True
+PEK,Beijing Capital,Asia-Pacific,airport,2011,78674513,True
+PEK,Beijing Capital,Asia-Pacific,airport,2012,81929352,True
+PEK,Beijing Capital,Asia-Pacific,airport,2013,83712355,True
+PEK,Beijing Capital,Asia-Pacific,airport,2014,86128313,True
+PEK,Beijing Capital,Asia-Pacific,airport,2015,89939049,True
+PEK,Beijing Capital,Asia-Pacific,airport,2016,94393454,True
+PEK,Beijing Capital,Asia-Pacific,airport,2017,95786296,True
+PEK,Beijing Capital,Asia-Pacific,airport,2018,100983290,True
+PEK,Beijing Capital,Asia-Pacific,airport,2019,100013642,True
+PEK,Beijing Capital,Asia-Pacific,airport,2020,34513827,True
+PEK,Beijing Capital,Asia-Pacific,airport,2021,32639013,True
+PEK,Beijing Capital,Asia-Pacific,airport,2022,12703342,True
+PEK,Beijing Capital,Asia-Pacific,airport,2023,52879156,True
+PEK,Beijing Capital,Asia-Pacific,airport,2024,67367428,True
+PEK,Beijing Capital,Asia-Pacific,airport,2025,70742712,True
+PVG,Shanghai Pudong,Asia-Pacific,airport,2005,23664967,True
+PVG,Shanghai Pudong,Asia-Pacific,airport,2006,26788586,True
+PVG,Shanghai Pudong,Asia-Pacific,airport,2007,28920432,True
+PVG,Shanghai Pudong,Asia-Pacific,airport,2008,28235691,True
+PVG,Shanghai Pudong,Asia-Pacific,airport,2009,31921009,True
+PVG,Shanghai Pudong,Asia-Pacific,airport,2010,40578621,True
+PVG,Shanghai Pudong,Asia-Pacific,airport,2011,41447730,True
+PVG,Shanghai Pudong,Asia-Pacific,airport,2012,44880164,True
+PVG,Shanghai Pudong,Asia-Pacific,airport,2013,47189849,True
+PVG,Shanghai Pudong,Asia-Pacific,airport,2014,51687894,True
+PVG,Shanghai Pudong,Asia-Pacific,airport,2015,60098073,True
+PVG,Shanghai Pudong,Asia-Pacific,airport,2016,66002414,True
+PVG,Shanghai Pudong,Asia-Pacific,airport,2017,70001237,True
+PVG,Shanghai Pudong,Asia-Pacific,airport,2018,74006331,True
+PVG,Shanghai Pudong,Asia-Pacific,airport,2019,76153455,True
+PVG,Shanghai Pudong,Asia-Pacific,airport,2020,30476531,True
+PVG,Shanghai Pudong,Asia-Pacific,airport,2021,32206814,True
+PVG,Shanghai Pudong,Asia-Pacific,airport,2022,14178386,True
+PVG,Shanghai Pudong,Asia-Pacific,airport,2023,54476397,True
+PVG,Shanghai Pudong,Asia-Pacific,airport,2024,76787039,True
+PVG,Shanghai Pudong,Asia-Pacific,airport,2025,84994548,True
+SIN,Singapore Changi,Asia-Pacific,airport,1984,8401869,True
+SIN,Singapore Changi,Asia-Pacific,airport,1985,8721495,True
+SIN,Singapore Changi,Asia-Pacific,airport,1986,8935268,True
+SIN,Singapore Changi,Asia-Pacific,airport,1987,10044764,True
+SIN,Singapore Changi,Asia-Pacific,airport,1988,11406446,True
+SIN,Singapore Changi,Asia-Pacific,airport,1989,12973237,True
+SIN,Singapore Changi,Asia-Pacific,airport,1990,14403580,True
+SIN,Singapore Changi,Asia-Pacific,airport,1991,15064489,True
+SIN,Singapore Changi,Asia-Pacific,airport,1992,16878248,True
+SIN,Singapore Changi,Asia-Pacific,airport,1993,18796328,True
+SIN,Singapore Changi,Asia-Pacific,airport,1994,20202637,True
+SIN,Singapore Changi,Asia-Pacific,airport,1995,21743196,True
+SIN,Singapore Changi,Asia-Pacific,airport,1996,23129802,True
+SIN,Singapore Changi,Asia-Pacific,airport,1997,23799228,True
+SIN,Singapore Changi,Asia-Pacific,airport,1998,22522532,True
+SIN,Singapore Changi,Asia-Pacific,airport,1999,24489677,True
+SIN,Singapore Changi,Asia-Pacific,airport,2000,26964183,True
+SIN,Singapore Changi,Asia-Pacific,airport,2001,26541729,True
+SIN,Singapore Changi,Asia-Pacific,airport,2002,27374329,True
+SIN,Singapore Changi,Asia-Pacific,airport,2003,23142687,True
+SIN,Singapore Changi,Asia-Pacific,airport,2004,28606033,True
+SIN,Singapore Changi,Asia-Pacific,airport,2005,30720366,True
+SIN,Singapore Changi,Asia-Pacific,airport,2006,33368099,True
+SIN,Singapore Changi,Asia-Pacific,airport,2007,35221203,True
+SIN,Singapore Changi,Asia-Pacific,airport,2008,36288050,True
+SIN,Singapore Changi,Asia-Pacific,airport,2009,36088996,True
+SIN,Singapore Changi,Asia-Pacific,airport,2010,40923716,True
+SIN,Singapore Changi,Asia-Pacific,airport,2011,45429263,True
+SIN,Singapore Changi,Asia-Pacific,airport,2012,49909599,True
+SIN,Singapore Changi,Asia-Pacific,airport,2013,52775360,True
+SIN,Singapore Changi,Asia-Pacific,airport,2014,53288852,True
+SIN,Singapore Changi,Asia-Pacific,airport,2015,54835555,True
+SIN,Singapore Changi,Asia-Pacific,airport,2016,58157704,True
+SIN,Singapore Changi,Asia-Pacific,airport,2017,61573595,True
+SIN,Singapore Changi,Asia-Pacific,airport,2018,64889685,True
+SIN,Singapore Changi,Asia-Pacific,airport,2019,67600960,True
+SIN,Singapore Changi,Asia-Pacific,airport,2020,11634898,True
+SIN,Singapore Changi,Asia-Pacific,airport,2021,3029310,True
+SIN,Singapore Changi,Asia-Pacific,airport,2022,31902373,True
+SIN,Singapore Changi,Asia-Pacific,airport,2023,58410752,True
+SIN,Singapore Changi,Asia-Pacific,airport,2024,67062706,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,1985,9150154,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,1986,9899551,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,1987,10833025,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,1988,12254388,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,1989,10156956,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,1990,11795236,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,1991,14085635,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,1992,14958288,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,1993,15867408,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,1994,17701590,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,1995,19052003,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,1996,20379424,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,1997,20910830,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,1998,21208628,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,1999,22266054,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2000,24477533,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2001,24792269,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2002,23194683,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2003,24478163,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2004,27198074,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2005,28456150,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2006,29984970,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2007,31847295,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2008,32901127,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2009,32998042,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2010,35650341,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2011,35673933,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2012,37008070,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2013,38150546,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2014,38732942,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2015,39808847,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2016,42017921,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2017,43330060,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2018,44429758,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2019,44428845,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2020,11227692,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2021,7901288,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2022,29056221,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2023,38717773,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2024,41460533,True
+SYD,Sydney Kingsford Smith,Asia-Pacific,airport,2025,42570668,True
+YYZ,Toronto Pearson,North America,airport,2008,30829446,True
+YYZ,Toronto Pearson,North America,airport,2009,29326003,True
+YYZ,Toronto Pearson,North America,airport,2010,30856749,True
+YYZ,Toronto Pearson,North America,airport,2011,32396667,True
+YYZ,Toronto Pearson,North America,airport,2012,34085509,True
+YYZ,Toronto Pearson,North America,airport,2013,35261531,True
+YYZ,Toronto Pearson,North America,airport,2014,37457812,True
+YYZ,Toronto Pearson,North America,airport,2015,39640129,True
+YYZ,Toronto Pearson,North America,airport,2016,42889733,True
+YYZ,Toronto Pearson,North America,airport,2017,45884420,True
+YYZ,Toronto Pearson,North America,airport,2018,48494047,True
+YYZ,Toronto Pearson,North America,airport,2019,49187804,True
+YYZ,Toronto Pearson,North America,airport,2020,12996101,True
+YYZ,Toronto Pearson,North America,airport,2021,12367942,True
+YYZ,Toronto Pearson,North America,airport,2022,35028484,True
+YYZ,Toronto Pearson,North America,airport,2023,43830389,True
+YYZ,Toronto Pearson,North America,airport,2024,45825353,True
+YYZ,Toronto Pearson,North America,airport,2025,45998881,True

@@ -1,0 +1,65 @@
+{
+  "options": {
+    "color": [
+      "#12A383",
+      "#12A383",
+      "#12A383",
+      "#12A383",
+      "#12A383",
+      "#12A383",
+      "#12A383",
+      "#12A383",
+      "#D63F7C",
+      "#D63F7C",
+      "#D63F7C",
+      "#D63F7C"
+    ],
+    "decimals": 0,
+    "heading": "Passengers, 2025 vs 2019 · %",
+    "height": 420,
+    "horizontal": true,
+    "labels": [
+      "Poland",
+      "Greece",
+      "Portugal",
+      "Italy",
+      "Spain",
+      "Ireland",
+      "Switzerland",
+      "France",
+      "Norway",
+      "Netherlands",
+      "Germany",
+      "Sweden"
+    ],
+    "showValues": true,
+    "suffix": "%",
+    "theme": {
+      "base": "light",
+      "bezel": "#000000",
+      "fg": "#141414",
+      "grid": "#e6e0d4",
+      "muted": "#5d5850",
+      "tile": "#fffdf8"
+    },
+    "values": [
+      [
+        37,
+        30,
+        22,
+        20,
+        19,
+        14,
+        3,
+        2,
+        -2,
+        -3,
+        -9,
+        -19
+      ]
+    ],
+    "width": 372
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}
