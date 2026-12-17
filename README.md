@@ -6,7 +6,7 @@
 
 Thirty years of global aviation, told through open data: how many people fly and where, the world's major airports and airlines, the travel economy around them, the technology that changed flying, and its impact on the climate. Then scenarios to 2035 and 2045, with honest ranges.
 
-> 🚧 **Work in progress.** Stages 1 to 4 of 6 are done: the data, the data audit, and the [findings](findings/README.md) for chapters 1 to 9. The forecasts, charts and the report site follow in the last two stages.
+> 🚧 **Work in progress.** Stages 1 to 5 of 6 are done: the data, the data audit, the [findings](findings/README.md) for chapters 1 to 9 and the [forecasts](findings/10-scenarios.md). The charts and the report site follow in the last stage.
 
 **Contents:** [What it will cover](#what-it-will-cover) · [Findings so far](#findings-so-far) · [Principles](#principles) · [Data](#data) · [Run it](#run-it) · [Layout](#layout)
 
@@ -36,6 +36,7 @@ Every chart will be drawn with [Bezel Charts](https://github.com/ShazMoghaddam/b
 - **[Technology and efficiency](findings/07-technology-and-efficiency.md)** CO2 per passenger-km fell 47% from 1995 to 2019, all from using less fuel, not cleaner fuel.
 - **[Climate](findings/08-climate.md)** Aviation's CO2 still rose 81% from 1995 to 2019. The US produces 25% of it.
 - **[Shocks](findings/09-shocks.md)** COVID cut world air travel by 60% in 2020. Hong Kong is still about 12% below 2018.
+- **[Scenarios to 2035 and 2045](findings/10-scenarios.md)** About 8.4 billion passengers in 2035 in the central case, and between 9.2 and 15.2 billion by 2045. Asia provides 60% of the growth to 2035. None of the scenarios brings aviation's CO2 below its 2019 level.
 
 Every number in the findings is computed from the data, and the build stops if the text says something the data no longer supports.
 
@@ -81,9 +82,10 @@ pytest
 ## Layout
 
 ```
-aviation/    pipeline code: downloader, sources, official hub readers, SEC reader, data audit, findings
+aviation/    pipeline code: downloader, sources, official hub readers, SEC reader, data audit, findings, models
 data/        fetch script, source register, audit, processed CSVs, hand-collected tables (data/manual)
 findings/    the chapters, their templates and the tables behind every chart
+models/      every forecasting assumption (assumptions.yaml) and how the models work
 tests/       offline checks on the code, the processed data and the audit
 ```
 

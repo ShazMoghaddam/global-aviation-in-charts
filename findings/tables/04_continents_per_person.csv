@@ -1,175 +1,175 @@
 continent,year,passengers_per_person
-Africa,1995,0.0412
-Asia,1995,0.0903
-Europe,1995,0.4253
-North America,1995,1.3247
-Oceania,1995,1.371
-South America,1995,0.1509
-Africa,1996,0.042
-Asia,1996,0.0937
-Europe,1996,0.456
-North America,1996,1.3969
-Oceania,1996,1.4601
-South America,1996,0.1634
-Africa,1997,0.0423
-Asia,1997,0.0957
-Europe,1997,0.4854
-North America,1997,1.431
-Oceania,1997,1.4613
-South America,1997,0.1764
-Africa,1998,0.0407
-Asia,1998,0.0954
-Europe,1998,0.4919
-North America,1998,1.4108
-Oceania,1998,1.3903
-South America,1998,0.1857
-Africa,1999,0.0426
-Asia,1999,0.0971
-Europe,1999,0.5344
-North America,1999,1.5407
-Oceania,1999,1.4501
-South America,1999,0.1816
-Africa,2000,0.0434
-Asia,2000,0.1039
-Europe,2000,0.5731
-North America,2000,1.6624
-Oceania,2000,1.5038
-South America,2000,0.1843
-Africa,2001,0.0391
-Asia,2001,0.1084
-Europe,2001,0.5671
-North America,2001,1.5599
-Oceania,2001,1.536
-South America,2001,0.2003
-Africa,2002,0.0424
-Asia,2002,0.1103
-Europe,2002,0.5656
-North America,2002,1.4503
-Oceania,2002,1.6884
-South America,2002,0.191
-Africa,2003,0.0426
-Asia,2003,0.1092
-Europe,2003,0.6098
-North America,2003,1.447
-Oceania,2003,1.756
-South America,2003,0.1751
-Africa,2004,0.0466
-Asia,2004,0.1282
-Europe,2004,0.6709
-North America,2004,1.6372
-Oceania,2004,1.7069
-South America,2004,0.1899
-Africa,2005,0.0513
-Asia,2005,0.13
-Europe,2005,0.7
-North America,2005,1.7246
-Oceania,2005,1.8001
-South America,2005,0.2033
-Africa,2006,0.0554
-Asia,2006,0.1406
-Europe,2006,0.7544
-North America,2006,1.7198
-Oceania,2006,1.8579
-South America,2006,0.2099
-Africa,2007,0.0578
-Asia,2007,0.1525
-Europe,2007,0.8154
+Africa,1995,0.0411946
+Asia,1995,0.0903115
+Europe,1995,0.425312
+North America,1995,1.32466
+Oceania,1995,1.37095
+South America,1995,0.150918
+Africa,1996,0.0419831
+Asia,1996,0.0937442
+Europe,1996,0.456013
+North America,1996,1.39693
+Oceania,1996,1.46012
+South America,1996,0.163444
+Africa,1997,0.0423171
+Asia,1997,0.0957299
+Europe,1997,0.485387
+North America,1997,1.43101
+Oceania,1997,1.46129
+South America,1997,0.176353
+Africa,1998,0.0406809
+Asia,1998,0.0954299
+Europe,1998,0.491875
+North America,1998,1.41082
+Oceania,1998,1.39027
+South America,1998,0.185672
+Africa,1999,0.0426495
+Asia,1999,0.0971403
+Europe,1999,0.534421
+North America,1999,1.54075
+Oceania,1999,1.45014
+South America,1999,0.181567
+Africa,2000,0.0433844
+Asia,2000,0.103924
+Europe,2000,0.573053
+North America,2000,1.66241
+Oceania,2000,1.50377
+South America,2000,0.184348
+Africa,2001,0.0390675
+Asia,2001,0.108425
+Europe,2001,0.567098
+North America,2001,1.55987
+Oceania,2001,1.53604
+South America,2001,0.200341
+Africa,2002,0.0423724
+Asia,2002,0.110282
+Europe,2002,0.565587
+North America,2002,1.45027
+Oceania,2002,1.68842
+South America,2002,0.191003
+Africa,2003,0.0425961
+Asia,2003,0.109211
+Europe,2003,0.609849
+North America,2003,1.44697
+Oceania,2003,1.75597
+South America,2003,0.175135
+Africa,2004,0.0465732
+Asia,2004,0.128187
+Europe,2004,0.670875
+North America,2004,1.63719
+Oceania,2004,1.70692
+South America,2004,0.189924
+Africa,2005,0.0513331
+Asia,2005,0.129962
+Europe,2005,0.700044
+North America,2005,1.72457
+Oceania,2005,1.80011
+South America,2005,0.203256
+Africa,2006,0.0554454
+Asia,2006,0.140581
+Europe,2006,0.754434
+North America,2006,1.71981
+Oceania,2006,1.85789
+South America,2006,0.209907
+Africa,2007,0.0577822
+Asia,2007,0.152469
+Europe,2007,0.815443
 North America,2007,1.7543
-Oceania,2007,1.8806
-South America,2007,0.2319
-Africa,2008,0.0594
-Asia,2008,0.1523
-Europe,2008,0.8282
-North America,2008,1.646
-Oceania,2008,1.96
-South America,2008,0.2703
-Africa,2009,0.0597
-Asia,2009,0.1681
+Oceania,2007,1.88055
+South America,2007,0.231912
+Africa,2008,0.0593807
+Asia,2008,0.152269
+Europe,2008,0.828171
+North America,2008,1.64603
+Oceania,2008,1.95997
+South America,2008,0.270327
+Africa,2009,0.0597068
+Asia,2009,0.168106
 Europe,2009,0.8077
-North America,2009,1.5797
-Oceania,2009,1.8606
-South America,2009,0.2864
-Africa,2010,0.0625
-Asia,2010,0.2116
-Europe,2010,0.9123
-North America,2010,1.5978
-Oceania,2010,2.155
-South America,2010,0.3389
-Africa,2011,0.0637
-Asia,2011,0.2257
-Europe,2011,0.9861
+North America,2009,1.57974
+Oceania,2009,1.86063
+South America,2009,0.286449
+Africa,2010,0.0624674
+Asia,2010,0.211638
+Europe,2010,0.912316
+North America,2010,1.59783
+Oceania,2010,2.15505
+South America,2010,0.338866
+Africa,2011,0.0637054
+Asia,2011,0.225727
+Europe,2011,0.986127
 North America,2011,1.6074
-Oceania,2011,2.2117
-South America,2011,0.3856
-Africa,2012,0.0651
-Asia,2012,0.2419
-Europe,2012,1.0032
-North America,2012,1.62
+Oceania,2011,2.21172
+South America,2011,0.385608
+Africa,2012,0.0651373
+Asia,2012,0.241949
+Europe,2012,1.00322
+North America,2012,1.61995
 Oceania,2012,2.2601
-South America,2012,0.4183
-Africa,2013,0.0663
-Asia,2013,0.2643
-Europe,2013,1.0269
-North America,2013,1.631
-Oceania,2013,2.2911
-South America,2013,0.4406
-Africa,2014,0.0655
-Asia,2014,0.2855
+South America,2012,0.418308
+Africa,2013,0.0662663
+Asia,2013,0.26434
+Europe,2013,1.02691
+North America,2013,1.63096
+Oceania,2013,2.29114
+South America,2013,0.440623
+Africa,2014,0.0654587
+Asia,2014,0.285455
 Europe,2014,1.0821
-North America,2014,1.6671
-Oceania,2014,2.2268
-South America,2014,0.4621
-Africa,2015,0.0685
-Asia,2015,0.3115
-Europe,2015,1.1561
-North America,2015,1.7398
-Oceania,2015,2.2437
-South America,2015,0.4779
-Africa,2016,0.0694
-Asia,2016,0.3412
-Europe,2016,1.2206
-North America,2016,1.7947
-Oceania,2016,2.2962
-South America,2016,0.4609
-Africa,2017,0.0734
-Asia,2017,0.3725
-Europe,2017,1.3002
-North America,2017,1.8793
-Oceania,2017,2.324
-South America,2017,0.469
-Africa,2018,0.0826
-Asia,2018,0.3982
+North America,2014,1.66706
+Oceania,2014,2.22682
+South America,2014,0.462064
+Africa,2015,0.0685478
+Asia,2015,0.311469
+Europe,2015,1.15614
+North America,2015,1.73983
+Oceania,2015,2.24368
+South America,2015,0.477932
+Africa,2016,0.0693802
+Asia,2016,0.341164
+Europe,2016,1.22062
+North America,2016,1.79471
+Oceania,2016,2.29616
+South America,2016,0.460851
+Africa,2017,0.0733984
+Asia,2017,0.372478
+Europe,2017,1.30021
+North America,2017,1.87926
+Oceania,2017,2.32395
+South America,2017,0.469046
+Africa,2018,0.0826312
+Asia,2018,0.398188
 Europe,2018,1.3963
-North America,2018,1.9507
-Oceania,2018,2.3445
-South America,2018,0.4892
-Africa,2019,0.0848
-Asia,2019,0.4106
-Europe,2019,1.4522
-North America,2019,1.9884
-Oceania,2019,2.3498
-South America,2019,0.5019
-Africa,2020,0.0293
-Asia,2020,0.1838
-Europe,2020,0.4546
-North America,2020,0.7764
-Oceania,2020,0.783
-South America,2020,0.1882
-Africa,2021,0.0365
-Asia,2021,0.1879
-Europe,2021,0.6109
+North America,2018,1.95067
+Oceania,2018,2.34453
+South America,2018,0.48922
+Africa,2019,0.0847528
+Asia,2019,0.410629
+Europe,2019,1.45222
+North America,2019,1.98844
+Oceania,2019,2.34984
+South America,2019,0.501925
+Africa,2020,0.02932
+Asia,2020,0.183827
+Europe,2020,0.454616
+North America,2020,0.776446
+Oceania,2020,0.783029
+South America,2020,0.188189
+Africa,2021,0.036533
+Asia,2021,0.18785
+Europe,2021,0.610901
 North America,2021,1.3135
-Oceania,2021,0.806
-South America,2021,0.2835
-Africa,2022,0.0579
-Asia,2022,0.2302
-Europe,2022,1.1177
-North America,2022,1.7954
-Oceania,2022,1.614
-South America,2022,0.4432
-Africa,2023,0.0718
-Asia,2023,0.3766
-Europe,2023,1.4212
-North America,2023,1.9342
-Oceania,2023,1.9775
-South America,2023,0.491
+Oceania,2021,0.806036
+South America,2021,0.28349
+Africa,2022,0.0579092
+Asia,2022,0.230225
+Europe,2022,1.11771
+North America,2022,1.79535
+Oceania,2022,1.61402
+South America,2022,0.443218
+Africa,2023,0.0717707
+Asia,2023,0.376588
+Europe,2023,1.42119
+North America,2023,1.93418
+Oceania,2023,1.97745
+South America,2023,0.491026

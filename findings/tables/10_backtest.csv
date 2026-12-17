@@ -1,0 +1,4 @@
+model,error_1_year,error_5_years,error_10_years,average_bias
+income,0.0267532,0.102901,0.223591,-0.123773
+trend,0.0330449,0.0640139,0.154247,-0.0835245
+machine_learning,0.0554134,0.159707,0.339581,-0.195298

@@ -73,7 +73,15 @@ def test_readme_summary_numbers_come_from_the_chapters():
         if not link:
             continue
         chapter = (report.ROOT / link.group(1)).read_text(encoding="utf-8")
-        for n in re.findall(r"\d+(?:\.\d+)?%", line):
+        for n in re.findall(r"\d+(?:\.\d+)?%|\d+(?:\.\d+)? billion", line):
             if n not in chapter:
                 problems.append(f"{n} in '{line[:50]}...' is not in {link.group(1)}")
     assert not problems, "\n".join(problems)
+
+
+def test_tables_round_to_significant_figures():
+    df = pd.DataFrame({"big": [8_391_234_567.891, 1.0e9], "small": [0.0123456789, -2.5]})
+    out = report.tidy(df)
+    assert out["big"].tolist() == [8_391_230_000, 1_000_000_000]
+    assert out["small"].tolist() == [0.0123457, -2.5]
+    assert report.significant(0.0) == 0.0

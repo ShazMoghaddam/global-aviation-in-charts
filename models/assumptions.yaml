@@ -1,0 +1,56 @@
+# Every assumption behind the forecasts and scenarios (chapter 10), in one place.
+# Change a value here and run `python findings/build.py` to see its effect.
+# Nothing in this file is data: these are choices, and the report labels them that way.
+
+# The model is fitted on these years. COVID (2020 to 2022) is left out as a one-off shock.
+fit_years: [1995, 2019]
+
+# Forecasts start after the last year of World Bank passenger data.
+start_year: 2023
+
+# Central forecast to this year, with a range from the backtest. Scenarios run further.
+forecast_to: 2035
+scenarios_to: 2045
+
+# In 2023 some regions were still below where the model puts them, because of COVID.
+# That gap is assumed to close evenly over this many years (to 2028).
+covid_gap_close_years: 5
+
+# Backtest: the model is refitted on data up to every year from the first to the last of
+# these (2004, 2005, ... 2014), and each time forecasts every following year to 2019.
+# The errors set the width of the forecast range.
+backtest_origins_from_to: [2004, 2014]
+
+# Income per person (GDP per person, adjusted for prices, constant 2021 dollars).
+# Central: each region keeps its own average growth from 2010 to 2019.
+# Low and high: this many percentage points a year below and above the central growth.
+income:
+  central_from_years: [2010, 2019]
+  low_minus_points: 1.0
+  high_plus_points: 1.0
+
+# Each region's income effect was learned in 1995 to 2019, when low-cost airlines and open skies
+# were transforming several markets (Europe's is 2.5: flying grew 2.5% for each 1% of income).
+# That boost is not assumed to repeat for ever: income effects above this value drift evenly
+# down to it by this year. Effects already below it (North America) are left alone.
+# Set fade_to to null to switch the fade off; chapter 10 shows both.
+income_effect_fade:
+  fade_to: 1.0
+  by_year: 2045
+
+# Population: World Bank projections (data/processed/population_projections.csv), the same
+# in every scenario.
+
+# CO2 per passenger-km keeps falling by this much a year (chapter 7).
+#   slow: 1.0% a year
+#   central: 1.7% a year, the 2010 to 2019 average
+#   fast: 2.6% a year, the 1995 to 2019 average
+efficiency_per_year:
+  slow: 0.010
+  central: 0.017
+  fast: 0.026
+
+# CO2 starts from Our World in Data's 2019 world total, the last normal year in that series.
+# Average trip length is held at its 2019 level, although trips have been getting longer
+# (chapter 1), so the CO2 scenarios lean low.
+co2_base_year: 2019
