@@ -1,0 +1,87 @@
+airline,name,year,load_factor_pct
+air_france_klm,Air France-KLM,2019,88.4
+air_france_klm,Air France-KLM,2020,60.1
+air_france_klm,Air France-KLM,2023,87.3
+air_france_klm,Air France-KLM,2024,87.8
+air_france_klm,Air France-KLM,2025,87.2
+airasia,AirAsia (Capital A),2024,89.0
+ana,ANA Holdings,2016,69.3
+ana,ANA Holdings,2017,70.9
+ana,ANA Holdings,2018,74.0
+ana,ANA Holdings,2019,74.6
+ana,ANA Holdings,2020,71.4
+ana,ANA Holdings,2021,36.3
+ana,ANA Holdings,2022,42.7
+ana,ANA Holdings,2023,69.0
+ana,ANA Holdings,2024,75.5
+ana,ANA Holdings,2025,77.9
+ana,ANA Holdings,2026,81.5
+cathay,Cathay Pacific,2016,84.5
+cathay,Cathay Pacific,2017,84.4
+cathay,Cathay Pacific,2018,84.1
+cathay,Cathay Pacific,2019,82.3
+cathay,Cathay Pacific,2020,58.0
+cathay,Cathay Pacific,2021,31.1
+cathay,Cathay Pacific,2022,73.6
+cathay,Cathay Pacific,2023,85.7
+cathay,Cathay Pacific,2024,83.2
+cathay,Cathay Pacific,2025,85.2
+china_southern,China Southern Airlines,2024,84.4
+china_southern,China Southern Airlines,2025,85.7
+emirates,Emirates,2017,75.1
+emirates,Emirates,2018,77.5
+emirates,Emirates,2019,76.8
+emirates,Emirates,2020,78.5
+emirates,Emirates,2021,44.3
+emirates,Emirates,2022,58.6
+emirates,Emirates,2023,79.5
+emirates,Emirates,2024,79.9
+emirates,Emirates,2025,78.9
+emirates,Emirates,2026,78.4
+iag,"International Airlines Group (British Airways, Iberia and others)",2019,84.6
+iag,"International Airlines Group (British Airways, Iberia and others)",2020,63.8
+iag,"International Airlines Group (British Airways, Iberia and others)",2021,64.5
+iag,"International Airlines Group (British Airways, Iberia and others)",2022,81.8
+iag,"International Airlines Group (British Airways, Iberia and others)",2023,85.3
+iag,"International Airlines Group (British Airways, Iberia and others)",2024,86.5
+iag,"International Airlines Group (British Airways, Iberia and others)",2025,85.6
+indigo,IndiGo (InterGlobe Aviation),2025,86.0
+indigo,IndiGo (InterGlobe Aviation),2026,84.4
+lufthansa,Lufthansa Group,2016,79.1
+lufthansa,Lufthansa Group,2017,80.9
+lufthansa,Lufthansa Group,2018,81.5
+lufthansa,Lufthansa Group,2019,82.6
+lufthansa,Lufthansa Group,2020,63.2
+lufthansa,Lufthansa Group,2021,61.6
+lufthansa,Lufthansa Group,2022,79.8
+lufthansa,Lufthansa Group,2023,82.9
+lufthansa,Lufthansa Group,2024,83.1
+lufthansa,Lufthansa Group,2025,83.2
+qantas,Qantas Group,2017,80.6
+qantas,Qantas Group,2018,83.2
+qantas,Qantas Group,2019,84.2
+qantas,Qantas Group,2020,82.3
+qantas,Qantas Group,2021,63.2
+qantas,Qantas Group,2022,67.9
+qantas,Qantas Group,2023,83.3
+qantas,Qantas Group,2024,82.7
+qantas,Qantas Group,2025,84.7
+qantas,Qantas Group,2026,84.5
+ryanair,Ryanair Group,2015,88.0
+ryanair,Ryanair Group,2016,93.0
+ryanair,Ryanair Group,2017,94.0
+ryanair,Ryanair Group,2018,95.0
+ryanair,Ryanair Group,2019,96.0
+ryanair,Ryanair Group,2020,95.0
+ryanair,Ryanair Group,2021,71.0
+ryanair,Ryanair Group,2022,82.0
+ryanair,Ryanair Group,2023,93.0
+ryanair,Ryanair Group,2024,94.0
+ryanair,Ryanair Group,2025,94.0
+ryanair,Ryanair Group,2026,94.0
+singapore,Singapore Airlines Group,2023,85.4
+singapore,Singapore Airlines Group,2024,88.0
+singapore,Singapore Airlines Group,2025,86.6
+singapore,Singapore Airlines Group,2026,87.7
+turkish,Turkish Airlines,2024,82.2
+turkish,Turkish Airlines,2025,83.2

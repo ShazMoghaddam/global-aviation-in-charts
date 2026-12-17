@@ -11,4 +11,8 @@ conclude and what is uncertain. The tables behind every chart are in
 - [2. Where the world flies](02-where-the-world-flies.md)
 - [3. The hubs](03-the-hubs.md)
 - [4. Head to head](04-head-to-head.md)
+- [5. The airlines](05-the-airlines.md)
+- [6. Beyond the runway](06-beyond-the-runway.md)
+- [7. Technology and efficiency](07-technology-and-efficiency.md)
+- [8. Climate](08-climate.md)
 - [9. Shocks](09-shocks.md)

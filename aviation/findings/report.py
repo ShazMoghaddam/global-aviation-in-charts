@@ -5,14 +5,24 @@ from __future__ import annotations
 import pandas as pd
 
 from ..config import ROOT
-from . import flying, head_to_head, hubs, regions, shocks
+from . import airlines, climate, economy, flying, head_to_head, hubs, regions, shocks, technology
 from .core import Chapter, render
 
 FINDINGS = ROOT / "findings"
 TEMPLATES = FINDINGS / "templates"
 TABLES = FINDINGS / "tables"
 
-CHAPTERS = [flying.build, regions.build, hubs.build, head_to_head.build, shocks.build]
+CHAPTERS = [
+    flying.build,
+    regions.build,
+    hubs.build,
+    head_to_head.build,
+    airlines.build,
+    economy.build,
+    technology.build,
+    climate.build,
+    shocks.build,
+]
 
 
 class ClaimError(RuntimeError):
