@@ -4,6 +4,9 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+### Added
+- A one-minute film about the report, made with Bezel Film, playing near the top of the README. Its film file and scene are in `film/`.
+
 ## [1.0.0] - 2026-12-17
 
 ### Added

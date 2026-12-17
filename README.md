@@ -15,7 +15,15 @@ Thirty years of global aviation, told through open data: how many people fly and
 
 **[Read the report →](https://shazmoghaddam.github.io/global-aviation-in-charts/)** Ten chapters, 40+ charts, light and dark themes, and every number checked against the data.
 
-**Contents:** [Chapters](#chapters) · [Headline findings](#headline-findings) · [Principles](#principles) · [Data](#data) · [Run it](#run-it) · [Layout](#layout) · [Credits](#credits)
+**Contents:** [See it in a minute](#see-it-in-a-minute) · [Chapters](#chapters) · [Headline findings](#headline-findings) · [Principles](#principles) · [Data](#data) · [Run it](#run-it) · [Layout](#layout) · [Credits](#credits)
+
+## See it in a minute
+
+A one-minute film about the report: who flies, what COVID did, efficiency against emissions, and the forecast to
+2035. It was made in code with [Bezel Film](https://github.com/ShazMoghaddam/bezel-film), my open-source toolkit for
+short films, and its film file and scene are in [`film/`](film).
+
+https://github.com/user-attachments/assets/7e2f5160-3cca-4426-8f11-1d4f2d028fd2
 
 ## Chapters
 
@@ -101,12 +109,14 @@ report/      the site's look (assets), its build script, and the banner and soci
 charts/      every chart as SVG in both themes, with its data snapshot (.spec.json)
 docs/        the built report site, served by GitHub Pages
 assets/      the README banner
+film/        the Bezel Film file and scene behind the film in the README
 tests/       offline checks on the code, the data, the audit, the findings and the site
 ```
 
 ## Credits
 
 - **Charts:** [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts) by Shaz Moghaddam.
+- **Film:** [Bezel Film](https://github.com/ShazMoghaddam/bezel-film) by Shaz Moghaddam, in the Dark keynote style.
 - **Map:** [World Map](https://github.com/ShazMoghaddam/world-map) by Shaz Moghaddam, embedded in chapter 8.
 - **Type:** Bebas Neue, IBM Plex Sans and IBM Plex Mono, all under the SIL Open Font License, self-hosted with their licences in `report/assets/fonts`.
 
